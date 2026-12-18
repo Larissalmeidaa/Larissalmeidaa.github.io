@@ -2,7 +2,7 @@
    Pra editar um texto, procure o projeto pelo "slug" e mude o campo. */
 window.CASOS = {
   "ai-safety": {
-    file: "ai-safety.c", cover: "img/projetos/ai-safety-1.jpg", repo: "https://github.com/vdornelass/pi2-squad-e7",
+    file: "ai-safety.c", cover: "img/mockups/ai-safety.jpg", repo: "https://github.com/vdornelass/pi2-squad-e7",
     stack: ["C99", "Raylib", "Haskell", "Jira", "GitHub Actions"],
     pt: {
       tag: "Projeto Integrador · CESAR School · 2026.2",
@@ -27,6 +27,7 @@ window.CASOS = {
       gallery: "Screens and behind the scenes"
     },
     shots: [
+      ["img/mockups/ai-safety.jpg", "O jogo e o diagrama da US05", "The game and the US05 diagram"],
       ["img/projetos/ai-safety-1.jpg", "Fase 1 · alerta de prompt injection", "Phase 1 · prompt injection alert"],
       ["img/projetos/ai-safety-2.jpg", "Fase 2 · erro de sintaxe e ataques", "Phase 2 · syntax error and attacks"],
       ["img/casos/ai-safety-fase3.jpg", "Fase 3 · context drift", "Phase 3 · context drift"],
@@ -67,7 +68,7 @@ window.CASOS = {
   },
 
   "geolead": {
-    file: "geolead-ai.cls", cover: "img/projetos/geolead-1.jpg", repo: "https://github.com/vdornelass/geolead-ai", light: true,
+    file: "geolead-ai.cls", cover: "img/mockups/geolead.jpg", repo: "https://github.com/vdornelass/geolead-ai", light: true,
     stack: ["Salesforce", "Apex", "LWC", "Flows", "ViaCEP API", "Jira"],
     pt: {
       tag: "Residência Porto Digital & Capgemini · 2026.2",
@@ -92,6 +93,7 @@ window.CASOS = {
       gallery: "Product screens"
     },
     shots: [
+      ["img/mockups/geolead.jpg", "Painel executivo e página do lead", "Executive dashboard and lead page"],
       ["img/projetos/geolead-1.jpg", "Painel executivo de ROI e metas", "Executive ROI and goals dashboard"],
       ["img/projetos/geolead-2.jpg", "Página do lead com score e copiloto", "Lead page with score and copilot"],
       ["img/projetos/geolead-3.jpg", "Captura guiada de lead em evento", "Guided lead capture at events"]
@@ -99,7 +101,7 @@ window.CASOS = {
   },
 
   "cade-o-dono": {
-    file: "cade-o-dono.html", cover: "img/projetos/cade-o-dono-1.jpg", repo: "https://github.com/Fililpe/cade-o-dono", site: "https://cade-o-dono.vercel.app",
+    file: "cade-o-dono.html", cover: "img/mockups/cade-o-dono.jpg", repo: "https://github.com/Fililpe/cade-o-dono", site: "https://cade-o-dono.vercel.app",
     stack: ["HTML", "CSS", "JavaScript", "Análise de dados", "Figma"],
     pt: {
       tag: "Residência Porto Digital · Prefeitura do Recife · 2026",
@@ -110,7 +112,7 @@ window.CASOS = {
       solution: { t: "Um fluxo único, três perfis.", p: "A plataforma junta denúncia, vistoria e gestão:", items: ["Cidadão denuncia o imóvel", "Agente de campo registra a vistoria", "Gestor acompanha tudo num dashboard georreferenciado", "Indicadores de sucesso: menos infestação, vistorias mais rápidas, menos desabamentos"] },
       mine: { t: "Minha parte: o problema em dados e na apresentação.", items: ["Pesquisa e análise de dados sobre imóveis abandonados no Recife", "Documentação do problema, riscos e indicadores de sucesso", "Construção e apresentação do pitch"] },
       results: { t: "Tecnologia a serviço da cidade.", p: "O projeto ligou o desafio da Prefeitura aos ODS 3 (saúde) e 11 (cidades sustentáveis), unindo três secretarias num só fluxo.", stats: [["3", "perfis de usuário"], ["3", "secretarias integradas"], ["ODS 3 e 11", "alinhados"]] },
-      gallery: "O time"
+      gallery: "Telas e equipe"
     },
     en: {
       tag: "Porto Digital residency · Recife City Hall · 2026",
@@ -124,6 +126,13 @@ window.CASOS = {
       gallery: "The team"
     },
     shots: [
+      ["img/mockups/cade-o-dono.jpg", "Painel do gestor e app do cidadão e do agente", "Manager dashboard and citizen and agent apps"],
+      ["img/casos/cdo-gestor-dash.jpg", "Gestor · matriz de prioridade", "Manager · priority matrix"],
+      ["img/casos/cdo-gestor-mapa.jpg", "Gestor · mapa de imóveis", "Manager · building map"],
+      ["img/casos/cdo-gestor-detalhe.jpg", "Gestor · detalhe do imóvel e protocolo de ação", "Manager · building detail and action protocol"],
+      ["img/casos/cdo-morador-home.jpg", "Cidadão · início", "Citizen · home"],
+      ["img/casos/cdo-morador-denuncia.jpg", "Cidadão · nova denúncia", "Citizen · new report"],
+      ["img/casos/cdo-agente-vistoria.jpg", "Agente · formulário de vistoria offline", "Agent · offline inspection form"],
       ["img/projetos/cade-o-dono-1.jpg", "Equipe na CESAR School", "Team at CESAR School"],
       ["img/projetos/cade-o-dono-2.jpg", "Equipe do Cadê o Dono", "The Cadê o Dono team"],
       ["img/projetos/cade-o-dono-3.jpg", "Identidade visual", "Visual identity"]
@@ -131,7 +140,7 @@ window.CASOS = {
   },
 
   "azul-crm": {
-    file: "azul_crm.py", cover: "img/projetos/azul-crm-1.jpg", repo: "https://github.com/nathalialimaa/azul-crm", site: "https://azul-crm-intelligence.onrender.com", light: true,
+    file: "azul_crm.py", cover: "img/mockups/azul.jpg", repo: "https://github.com/nathalialimaa/azul-crm", site: "https://azul-crm-intelligence.onrender.com", light: true,
     stack: ["Python", "FastAPI", "Streamlit", "Gemini", "SQLite", "Dados ANAC"],
     pt: {
       tag: "Hackathon Avanade · 2026",
@@ -156,6 +165,7 @@ window.CASOS = {
       gallery: "Screens"
     },
     shots: [
+      ["img/mockups/azul.jpg", "Desktop, tablet e celular", "Desktop, tablet and phone"],
       ["img/projetos/azul-crm-1.jpg", "Visão geral no desktop", "Desktop overview"],
       ["img/casos/azul-tablet.jpg", "Versão tablet", "Tablet version"],
       ["img/casos/azul-mobile.jpg", "Versão celular", "Phone version"]
@@ -198,32 +208,38 @@ window.CASOS = {
   },
 
   "localizacao": {
-    file: "localizacao.md", cover: "img/projetos/localizacao-1.jpg",
-    stack: ["Pesquisa de campo", "Dados abertos", "Dashboard", "SMS", "B2G"],
+    file: "localizacao.md", cover: "img/mockups/localizacao.jpg", repo: "https://github.com/i-barbosa/LocalizAcao", site: "https://i-barbosa.github.io/trajeto-seguro-wifi/",
+    stack: ["Pesquisa de campo", "Google Forms", "Figma Make", "Dashboard", "B2G", "LGPD"],
     pt: {
-      tag: "Hackathon Recriando o Recife · 2026",
-      title: "LocalizAção: voltar pra casa sem medo.",
-      tagline: "Iniciativa que promove segurança e autonomia no deslocamento noturno de estudantes, com rotas iluminadas, alertas por SMS e dashboards pra gestão pública.",
-      meta: { ctx: "Desafios de segurança urbana da Prefeitura do Recife", role: "Pesquisa de campo, negócio e pitch", time: "2026 · em equipe", status: "Concluído" },
-      problem: { t: "A insegurança afasta estudantes da faculdade.", p: "Ouvimos quem vive essa realidade. Relatos de assaltos, assédio em ônibus lotados e gente mudando de rota pra se proteger mostraram que o problema afeta a permanência na universidade." },
-      solution: { t: "Rotas mais seguras e dados pra decidir.", p: "Como garantir segurança e autonomia no deslocamento noturno dos estudantes da Região Metropolitana do Recife?", items: ["Rotas iluminadas e tecnologia urbana nos trajetos", "Interface interativa e alertas por SMS, que funcionam sem internet", "Dashboard pra prefeitura acompanhar os pontos críticos", "Modelo B2G, com participação da população"] },
-      mine: { t: "Minha parte: ouvir, comparar e contar.", items: ["Pesquisa de campo com estudantes: o formulário que chegou a 83 respostas", "Análise de concorrentes e do modelo de negócio B2G", "Montagem dos slides e do pitch"] },
-      results: { t: "Os números que guiaram a solução.", p: "A pesquisa deu base pra cada decisão do projeto.", stats: [["83", "pessoas ouvidas"], ["81%", "não se sentem seguras no trajeto"], ["25%", "já foram assaltadas ou ameaçadas"]] },
-      gallery: "O time"
+      tag: "Hackathon Recriando a Cidade · Prefeitura do Recife / Emprel · 2026",
+      title: "LocalizAção: transformar medo em dado.",
+      tagline: "Plataforma que coleta relatos geolocalizados de insegurança no trajeto de estudantes e entrega um painel público pra cidade decidir onde investir em iluminação, policiamento e transporte.",
+      meta: { ctx: "Trilha Segurança · Desafio #5", role: "Pesquisa de campo, negócio e pitch", time: "19 de setembro de 2026 · equipe de 9", status: "Concluído · protótipo no ar" },
+      problem: { t: "A insegurança no trajeto muda a vida de quem estuda.", p: "Não é só estatística de crime: é gente trocando de curso, largando matéria noturna e mudando de rota. Ouvimos estudantes da Região Metropolitana do Recife e os relatos foram de assalto, assédio em ônibus lotado e postes apagados." },
+      solution: { t: "Coletar, somar e mostrar onde agir.", p: "Como garantir segurança e autonomia no deslocamento noturno dos estudantes da RMR?", items: ["Formulário curto (cerca de 1 minuto) com localização opcional, em dois canais: tela de Wi-Fi público \"Trajeto Seguro\" e link oficial por SMS ou WhatsApp", "Painel com 5 abas: geral, por gênero, por turno, demandas e depoimentos, atualizado ao vivo", "Mapa de risco da RMR e ranking dos bairros mais citados", "Modelo B2G, com requisitos de LGPD mapeados pra uma versão de produção"] },
+      mine: { t: "Minha parte: ouvir, comparar e contar.", items: ["Pesquisa de campo com estudantes, que chegou a 83 respostas", "Análise de concorrentes e do modelo de negócio B2G", "Montagem dos slides e do pitch pra banca"] },
+      results: { t: "O que a pesquisa revelou.", p: "Um achado surpreendeu: o turno da manhã apareceu como o mais inseguro, contrariando a ideia de que só a noite é perigosa. Dois respondentes, sem combinar, citaram o mesmo trecho escuro entre o Recife Antigo e as Graças.", stats: [["83", "pessoas ouvidas"], ["81%", "não se sentem seguras no trajeto"], ["21%", "já foram assaltadas ou ameaçadas"], ["25%", "mudaram de rota ou horário"]] },
+      gallery: "Painel, pesquisa e pitch"
     },
     en: {
-      tag: "Recriando o Recife Hackathon · 2026",
-      title: "LocalizAção: getting home without fear.",
-      tagline: "Initiative for safe, autonomous night commutes for students, with lit routes, SMS alerts and dashboards for the city.",
-      meta: { ctx: "Urban safety challenges from Recife City Hall", role: "Field research, business and pitch", time: "2026 · team project", status: "Completed" },
-      problem: { t: "Insecurity keeps students away from college.", p: "We listened to people living this. Stories of robberies, harassment on crowded buses and students changing routes showed the problem affects whether they stay in college." },
-      solution: { t: "Safer routes and data to decide.", p: "How can we make students' night commutes in Greater Recife safe and autonomous?", items: ["Lit routes and urban technology along the way", "Interactive interface and SMS alerts that work offline", "Dashboard for the city to track critical spots", "B2G model with citizen participation"] },
-      mine: { t: "My part: listening, comparing and telling the story.", items: ["Field research with students: the survey reached 83 answers", "Competitor analysis and the B2G business model", "Built the slides and the pitch"] },
-      results: { t: "The numbers behind the solution.", p: "The survey grounded every decision in the project.", stats: [["83", "people surveyed"], ["81%", "don't feel safe on the way"], ["25%", "have been robbed or threatened"]] },
-      gallery: "The team"
+      tag: "Recriando a Cidade Hackathon · Recife City Hall / Emprel · 2026",
+      title: "LocalizAção: turning fear into data.",
+      tagline: "Platform that collects geo-located reports of insecurity on students' commutes and delivers a public dashboard so the city can decide where to invest in lighting, policing and transit.",
+      meta: { ctx: "Safety track · Challenge #5", role: "Field research, business and pitch", time: "September 19, 2026 · team of 9", status: "Completed · prototype live" },
+      problem: { t: "Commute insecurity changes students' lives.", p: "It's not just crime statistics: people switch programs, drop evening classes and change routes. We listened to students in Greater Recife and heard about robberies, harassment on crowded buses and dark streets." },
+      solution: { t: "Collect, aggregate and show where to act.", p: "How can we make students' night commutes in Greater Recife safe and autonomous?", items: ["Short form (about 1 minute) with optional location, on two channels: a public \"Trajeto Seguro\" Wi-Fi screen and an official SMS or WhatsApp link", "Dashboard with 5 tabs: overview, gender, shift, demands and testimonials, updated live", "Risk map of Greater Recife and a ranking of the most cited neighborhoods", "B2G model, with privacy (LGPD) requirements mapped for production"] },
+      mine: { t: "My part: listening, comparing and telling the story.", items: ["Field research with students, reaching 83 answers", "Competitor analysis and the B2G business model", "Built the slides and the pitch for the judges"] },
+      results: { t: "What the survey revealed.", p: "One finding surprised us: the morning shift came out as the least safe, against the idea that only nights are dangerous. Two respondents, independently, named the same dark stretch between Recife Antigo and Graças.", stats: [["83", "people surveyed"], ["81%", "don't feel safe on the way"], ["21%", "have been robbed or threatened"], ["25%", "changed route or schedule"]] },
+      gallery: "Dashboard, research and pitch"
     },
     shots: [
-      ["img/projetos/localizacao-1.jpg", "Equipe do LocalizAção", "The LocalizAção team"]
+      ["img/mockups/localizacao.jpg", "Painel LocalizAção", "LocalizAção dashboard"],
+      ["img/casos/loc-mapa.jpg", "Mapa de risco da RMR", "Greater Recife risk map"],
+      ["img/casos/loc-bairros.jpg", "Bairros mais citados", "Most cited neighborhoods"],
+      ["img/casos/loc-dados.jpg", "Dados da pesquisa", "Survey data"],
+      ["img/casos/loc-solucao.jpg", "A solução", "The solution"],
+      ["img/casos/loc-fluxo.jpg", "Fluxo dos dados", "Data flow"],
+      ["img/projetos/localizacao-1.jpg", "A equipe", "The team"]
     ]
   }
 };
