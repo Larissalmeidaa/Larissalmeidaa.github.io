@@ -325,7 +325,7 @@ h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.01em;
 .about { grid-template-columns: 340px 1fr; gap: 56px; align-items: center; }
 .arch-wrap { position: relative; padding: 20px; }
 .arch { position: relative; aspect-ratio: 3/4; border-radius: 999px 999px 18px 18px; padding: 3px; background: linear-gradient(160deg, var(--pink), var(--lilac), #7DD3FC); box-shadow: 0 30px 80px -30px rgba(240,171,252,.6); }
-.arch img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; border-radius: 999px 999px 16px 16px; display: block; }
+.arch img { width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: 999px 999px 16px 16px; display: block; }
 .orbit-line { position: absolute; border: 1px solid rgba(196,181,253,.3); border-radius: 50%; pointer-events: none; z-index: 2; }
 .orbit-line.o1 { left: -30px; right: -30px; top: 26%; height: 24%; transform: rotate(-10deg); }
 .orbit-line.o2 { left: -50px; right: 10px; top: 50%; height: 30%; transform: rotate(12deg); }
