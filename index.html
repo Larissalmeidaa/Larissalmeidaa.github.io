@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Larissa Almeida · Software, Dados e IA</title>
+  <meta name="description" content="Portfólio de Larissa Almeida, estudante de ADS na CESAR School (Recife). Projetos de software, dados e IA: AI Safety, GAGS, GeoLead AI, Cadê o Dono, Azul CRM, DAI e mais.">
+  <meta property="og:title" content="Larissa Almeida · Portfólio">
+  <meta property="og:description" content="Estudante de ADS na CESAR School · Software, Dados e IA">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%237C3AED'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>L</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topbar">
+    <a href="#topo" class="logo" aria-label="Início">larissa<span>.</span>dev</a>
+    <nav aria-label="Seções">
+      <a href="#projetos">Projetos</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="theme" id="theme" aria-label="Alternar tema claro ou escuro">◐</button>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" id="topo">
+      <div class="hero-text">
+        <p class="badge"><span class="dot"></span> Buscando estágio · QA, Dev ou Dados</p>
+        <p class="hello" aria-hidden="true">&gt; oi, eu sou</p>
+        <h1>Larissa Almeida<span class="cursor" aria-hidden="true">_</span></h1>
+        <p class="lead">Estudante de ADS na CESAR School · <em>Software, Dados e IA</em></p>
+        <p class="intro">Transformo problemas reais em software, principalmente com dados e IA. Já passei por hackathons, pela residência do Porto Digital e por projetos em equipe, quase sempre cuidando de requisitos, pesquisa e qualidade.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projetos">Ver projetos →</a>
+          <a class="btn" href="#contato">Falar comigo</a>
+          <a class="btn ghost" href="https://github.com/Larissalmeidaa" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <span class="initials" aria-hidden="true">LA</span>
+          <!-- Coloque sua foto em img/eu.jpg (quadrada). Se não existir, aparecem as iniciais. -->
+          <img src="img/eu.jpg" alt="Foto de Larissa Almeida sorrindo, com o mar do Recife ao fundo" onerror="this.remove()">
+        </div>
+      </div>
+    </section>
+
+    <ul class="facts" aria-label="Destaques">
+      <li><strong>5+</strong><span>hackathons e ideathons</span></li>
+      <li><strong>🏆 1º lugar</strong><span>Hacka Vibes Queer</span></li>
+      <li><strong>Residente</strong><span>Porto Digital · Capgemini</span></li>
+      <li><strong>9+</strong><span>projetos em equipe</span></li>
+    </ul>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section">
+      <div class="section-head">
+        <span class="num">01</span>
+        <h2>Projetos</h2>
+        <p>Quase tudo foi feito em equipe, então os repositórios ficam na conta de colegas. Em cada card eu conto qual foi a minha parte.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filtrar projetos">
+        <button class="chip active" data-filter="all" aria-pressed="true">Todos</button>
+        <button class="chip" data-filter="hackathon" aria-pressed="false">Hackathons</button>
+        <button class="chip" data-filter="residencia" aria-pressed="false">Residência</button>
+        <button class="chip" data-filter="academico" aria-pressed="false">Acadêmicos</button>
+        <button class="chip" data-filter="pessoal" aria-pressed="false">Pessoais</button>
+      </div>
+
+      <div class="grid">
+        <!-- AI SAFETY -->
+        <article class="card featured" data-cat="academico">
+          <div class="cover" style="--g: linear-gradient(135deg,#1a1033,#3b0764)">
+            <img src="img/projetos/ai-safety.jpg" alt="Tela do jogo AI Safety: arena com o alerta PROMPT INJECTION e o terminal de diretrizes" loading="lazy">
+          </div>
+          <div class="body">
+            <p class="ctx">Projeto Integrador · 2026.2 · <span class="ok">Concluído</span></p>
+            <h3>AI Safety</h3>
+            <p>Jogo educativo sobre alinhamento ético de IA: você é uma AI Safety Engineer e precisa reprogramar o modelo AURA-67 antes de um colapso. Feito em C com Raylib por um squad de 8 pessoas, integrando 5 disciplinas, com release final v2.0.0.</p>
+            <p class="role"><b>Minha parte:</b> liderei a frente de Engenharia de Software &amp; QA: requisitos funcionais e não funcionais, Documento de Visão e Arquitetura, casos de teste e validação. Gestão no Jira.</p>
+            <ul class="tags"><li>C</li><li>Raylib</li><li>Requisitos</li><li>QA</li><li>Jira</li></ul>
+            <div class="links">
+              <a class="link" href="https://github.com/vdornelass/pi2-squad-e7" target="_blank" rel="noopener">Repositório ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- GAGS -->
+        <article class="card" data-cat="hackathon">
+          <div class="cover" style="--g: linear-gradient(135deg,#E4405F,#F59E0B 50%,#10B981 75%,#6366F1)">
+            <span class="cover-title">GAGS</span>
+            <!-- Foto do time/pitch: img/projetos/gags.jpg -->
+            <img src="img/projetos/gags.jpg" alt="Equipe do GAGS com o troféu de 1º lugar no Hacka Vibes Queer" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="body">
+            <p class="ctx">Hackathon · <b class="win">🏆 1º lugar</b> Hacka Vibes Queer 2026.1</p>
+            <h3>GAGS</h3>
+            <p>Gestão de Acolhimento e Governança em Saúde: plataforma que facilita o acesso da comunidade LGBTQIAPN+ a profissionais de saúde inclusivos, com busca, agendamento e conteúdos confiáveis.</p>
+            <p class="role"><b>Minha parte:</b> pesquisa das dores da comunidade, construção de personas e análise de concorrentes, organizadas num Notion compartilhado com o time.</p>
+            <ul class="tags"><li>Pesquisa</li><li>Personas</li><li>TypeScript</li><li>Saúde</li></ul>
+            <div class="links">
+              <a class="link" href="https://gag-hackavibe.vercel.app" target="_blank" rel="noopener">Ver site ↗</a>
+              <a class="link" href="https://github.com/alicessena/GAGSHackVibe" target="_blank" rel="noopener">Repositório ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- GEOLEAD -->
+        <article class="card" data-cat="residencia">
+          <div class="cover">
+            <img src="img/projetos/geolead-equipe.jpg" alt="Equipe da residência Porto Digital e Capgemini que desenvolveu o GeoLead AI" loading="lazy">
+          </div>
+          <div class="body">
+            <p class="ctx">Residência Porto Digital &amp; Capgemini · <span class="ok">Concluído</span></p>
+            <h3>GeoLead AI</h3>
+            <p>Gestão inteligente de campanhas e leads regionais no Salesforce: validação geográfica com a API ViaCEP, governança de orçamento e speed-to-lead pra aumentar a conversão de vendas em diferentes cidades.</p>
+            <!-- TODO: descrever a sua parte no GeoLead -->
+            <p class="role"><b>Minha parte:</b> desenvolvimento em equipe na plataforma Salesforce, com gestão ágil no Jira.</p>
+            <ul class="tags"><li>Salesforce</li><li>Apex</li><li>LWC</li><li>API REST</li><li>Jira</li></ul>
+            <div class="links">
+              <a class="link" href="https://github.com/vdornelass/geolead-ai" target="_blank" rel="noopener">Repositório ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CADÊ O DONO -->
+        <article class="card" data-cat="residencia">
+          <div class="cover dark">
+            <img src="img/projetos/cade-o-dono-equipe.jpg" alt="Equipe do Cadê o Dono na CESAR School segurando cubos com o logo da escola" loading="lazy">
+          </div>
+          <div class="body">
+            <p class="ctx">Residência Porto Digital · Prefeitura do Recife</p>
+            <h3>Cadê o Dono?</h3>
+            <p>Plataforma pra mapear imóveis fechados e abandonados no Recife, que viram criadouros do Aedes aegypti. Tem fluxos separados pra cidadãos (denúncia), agentes de campo (vistoria) e gestores (dashboard).</p>
+            <!-- TODO: descrever a sua parte no Cadê o Dono -->
+            <p class="role"><b>Minha parte:</b> análise de dados sobre imóveis abandonados e construção da solução em equipe.</p>
+            <ul class="tags"><li>Dados</li><li>HTML/CSS/JS</li><li>Setor público</li><li>ODS 3 e 11</li></ul>
+            <div class="links">
+              <a class="link" href="https://cade-o-dono.vercel.app" target="_blank" rel="noopener">Ver site ↗</a>
+              <a class="link" href="https://github.com/Fililpe/cade-o-dono" target="_blank" rel="noopener">Repositório ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- AZUL CRM -->
+        <article class="card" data-cat="hackathon">
+          <div class="cover">
+            <img src="img/projetos/azul-crm.jpg" alt="Dashboard do Azul CRM com visão geral de clientes e risco de evasão" loading="lazy">
+          </div>
+          <div class="body">
+            <p class="ctx">Hackathon Avanade</p>
+            <h3>Azul CRM Intelligence</h3>
+            <p>Plataforma de inteligência de CRM que identifica clientes de alto valor, mostra sinais de evasão e sugere a próxima ação de retenção, com assistente em IA (Gemini). Usa dados públicos da ANAC e clientes sintéticos.</p>
+            <!-- TODO: descrever a sua parte no Azul CRM -->
+            <p class="role"><b>Minha parte:</b> construção da solução em dupla com a Nathalia Lima.</p>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>Streamlit</li><li>Gemini</li><li>Dados</li></ul>
+            <div class="links">
+              <a class="link" href="https://azul-crm-intelligence.onrender.com" target="_blank" rel="noopener">Ver site ↗</a>
+              <a class="link" href="https://github.com/nathalialimaa/azul-crm" target="_blank" rel="noopener">Repositório ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- DAI -->
+        <article class="card" data-cat="hackathon">
+          <div class="cover" style="--g: linear-gradient(135deg,#0B1D51,#1E3A8A)">
+            <img src="img/projetos/dai.jpg" alt="Tela inicial do app DAI Saúde: ficha médica pessoal, acesso controlado e QR Code de emergência" loading="lazy">
+          </div>
+          <div class="body">
+            <p class="ctx">Ideathon de Acessibilidade · Recife</p>
+            <h3>DAI: Dados de Acessibilidade e Identificação</h3>
+            <p>App que transforma informações essenciais de saúde numa ficha médica acessível por QR Code em emergências. Pensado pra pessoas com deficiência visual: a ficha completa só abre com CPF, e a IA lê o conteúdo em voz alta.</p>
+            <p class="role"><b>Minha parte:</b> análise de concorrentes (Be My Eyes, MedicAlert e outros) e fluxo de telas seguindo a WCAG 2.2.</p>
+            <ul class="tags"><li>Acessibilidade</li><li>WCAG 2.2</li><li>IA</li><li>Figma</li></ul>
+            <div class="links">
+              <a class="link" href="https://sniff-cherry-93985591.figma.site/" target="_blank" rel="noopener">Ver protótipo ↗</a>
+              <a class="link" href="https://github.com/wqiluc/Ideathon_Rfec_2026_2_MVP-DAI" target="_blank" rel="noopener">Repositório ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- LOCALIZAÇÃO -->
+        <article class="card" data-cat="hackathon">
+          <div class="cover" style="--g: linear-gradient(135deg,#0F172A,#7C3AED)">
+            <img src="img/eventos/recriando-recife.jpg" alt="Equipe do LocalizAção no hackathon Recriando o Recife" loading="lazy">
+          </div>
+          <div class="body">
+            <p class="ctx">Hackathon · Recriando o Recife</p>
+            <h3>LocalizAção</h3>
+            <p>Como garantir segurança e autonomia no deslocamento noturno dos estudantes da Região Metropolitana do Recife? Ouvimos 83 pessoas: <b>81%</b> não se sentem seguras no trajeto pra faculdade e <b>25%</b> já foram assaltadas ou ameaçadas. A proposta junta rotas iluminadas, tecnologia urbana, alertas por SMS e dashboards pra gestão pública (B2G).</p>
+            <!-- TODO: descrever a sua parte no LocalizAção -->
+            <p class="role"><b>Minha parte:</b> construção da solução em equipe, da pesquisa ao pitch.</p>
+            <ul class="tags"><li>Pesquisa</li><li>Dados abertos</li><li>Dashboard</li><li>Cidade</li></ul>
+          </div>
+        </article>
+
+        <!-- SOLAIS -->
+        <article class="card" data-cat="academico">
+          <div class="cover" style="--g: linear-gradient(135deg,#C2410C,#F59E0B)">
+            <span class="cover-title">SOLAIS</span>
+          </div>
+          <div class="body">
+            <p class="ctx">Projeto acadêmico · CESAR School · <span class="ok">Concluído</span></p>
+            <h3>SOLAIS</h3>
+            <p>Módulo de login e autenticação em Python com arquitetura MVC e CRUD em arquivo. Meu primeiro projeto de software maior, feito em equipe com branches e pull requests.</p>
+            <p class="role"><b>Minha parte:</b> desenvolvimento e documentação do código pra apresentação.</p>
+            <ul class="tags"><li>Python</li><li>MVC</li><li>Git</li></ul>
+            <div class="links">
+              <a class="link" href="https://github.com/Vini-Lino/Solais" target="_blank" rel="noopener">Repositório ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- RORY'S GAME -->
+        <article class="card" data-cat="pessoal">
+          <div class="cover" style="--g: linear-gradient(135deg,#7C2D12,#D97706)">
+            <span class="cover-title">☕ Rory's<br>Game</span>
+            <!-- Print do jogo: img/projetos/rorys-game.jpg -->
+            <img src="img/projetos/rorys-game.jpg" alt="Tela do Rory's Game" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="body">
+            <p class="ctx">Projeto pessoal · <span class="wip">Em andamento</span></p>
+            <h3>Rory's Game</h3>
+            <p>Jogo 2D em Python inspirado em Gilmore Girls, em que a Lorelai corre atrás de café. Meu projeto pra praticar Python por conta própria.</p>
+            <ul class="tags"><li>Python</li><li>pygame</li></ul>
+            <div class="links">
+              <a class="link" href="https://github.com/Larissalmeidaa/Rory-s-game" target="_blank" rel="noopener">Repositório ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section id="trajetoria" class="section">
+      <div class="section-head">
+        <span class="num">02</span>
+        <h2>Trajetória</h2>
+        <p>Formação, residência e os eventos onde eu mais aprendi.</p>
+      </div>
+
+      <div class="exp">
+        <div class="exp-card">
+          <p class="ctx">2026 – jul/2028 (previsão)</p>
+          <h3>Análise e Desenvolvimento de Sistemas</h3>
+          <p class="org">CESAR School · Recife</p>
+          <p>Programação Imperativa e Funcional, Engenharia de Software, IHC, Lógica para Computação.</p>
+        </div>
+        <div class="exp-card">
+          <p class="ctx">2026.2</p>
+          <h3>Residência Tecnológica · Software &amp; IA</h3>
+          <p class="org">Porto Digital · com Capgemini e Prefeitura do Recife</p>
+          <p>Projetos reais com Salesforce, análise de dados e IA: GeoLead AI e Cadê o Dono.</p>
+        </div>
+        <div class="exp-card">
+          <p class="ctx">2026</p>
+          <h3>Cursos livres</h3>
+          <p class="org">Treina Recife</p>
+          <p>Inteligência Artificial na Prática (24h) e formação Full Stack: lógica com Java e banco de dados MySQL.</p>
+        </div>
+      </div>
+
+      <h3 class="sub">Eventos e comunidade</h3>
+      <ol class="timeline">
+        <li>
+          <span class="when">dez 2026</span>
+          <b>Hackathon de Artigo Científico Trilha Pós · Porto Digital</b>
+          <span>Artigo em equipe sobre a influência da IA na autonomia e no desenvolvimento socioemocional de crianças.</span>
+          <img class="ev" src="img/eventos/trilha-pos.jpg" alt="Hackathon Trilha Pós" onload="this.classList.add('loaded')" onerror="this.remove()">
+        </li>
+        <li>
+          <span class="when">nov 2026</span>
+          <b>REC'n'Play</b>
+          <span>Participante no maior festival de tecnologia e economia criativa do Recife.</span>
+          <img class="ev" src="img/eventos/recnplay.jpg" alt="Larissa no REC'n'Play" onload="this.classList.add('loaded')" onerror="this.remove()">
+        </li>
+        <li>
+          <span class="when">2026</span>
+          <b>Hackathon Avanade</b>
+          <span>Criei o Azul CRM com a Nathalia Lima.</span>
+          <img class="ev" src="img/eventos/avanade.jpg" alt="Hackathon Avanade" onload="this.classList.add('loaded')" onerror="this.remove()">
+        </li>
+        <li>
+          <span class="when">set 2026</span>
+          <b>Staff voluntária · Mangue Bit</b>
+          <span>Apoio na organização do evento de tecnologia.</span>
+          <img class="ev wide" src="img/eventos/mangue-bit.jpg" alt="Larissa com a equipe de staff no credenciamento do Mangue Bit" onload="this.classList.add('loaded')" onerror="this.remove()">
+        </li>
+        <li>
+          <span class="when">set 2026</span>
+          <b>Hackathon Recriando o Recife · LocalizAção</b>
+          <span>Solução pra segurança de estudantes no trajeto noturno, com pesquisa de 83 respostas. Detalhes no card de projetos.</span>
+        </li>
+        <li>
+          <span class="when">ago 2026</span>
+          <b>Make-A-Thon · Friends of Figma Recife</b>
+          <span>Time The Bumpers: criamos a marca fictícia Araguaia e o carro Harpia.</span>
+          <img class="ev" src="img/eventos/makeathon.jpg" alt="Make-A-Thon Friends of Figma" onload="this.classList.add('loaded')" onerror="this.remove()">
+        </li>
+        <li>
+          <span class="when">jun 2026</span>
+          <b>🏆 Hacka Vibes Queer · 1º lugar</b>
+          <span>Meu primeiro hackathon, com o GAGS.</span>
+          <img class="ev" src="img/eventos/hacka-vibes.jpg" alt="Larissa com o troféu do Hacka Vibes Queer" onload="this.classList.add('loaded')" onerror="this.remove()">
+        </li>
+        <li>
+          <span class="when">mai 2026</span>
+          <b>Staff voluntária · CESAR Beat</b>
+          <span>Voluntariado no evento da CESAR School.</span>
+          <img class="ev" src="img/eventos/cesar-beat.jpg" alt="Larissa no CESAR Beat" onload="this.classList.add('loaded')" onerror="this.remove()">
+        </li>
+        <li>
+          <span class="when">sempre</span>
+          <b>SWITAB · Supporting Women in Computing Across Borders</b>
+          <span>Rede de apoio a mulheres estudantes de tecnologia de várias universidades.</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+      <div class="section-head">
+        <span class="num">03</span>
+        <h2>Sobre mim</h2>
+      </div>
+      <div class="about">
+        <div class="about-text">
+          <p>Oi! Sou a Larissa. Vim do interior e trabalhava na área administrativa e com atendimento digital como freelancer. Decidi mudar de rota: fiz o vestibular da CESAR School, passei e me mudei pra Recife pra estudar tecnologia.</p>
+          <p>Lidar com pessoas e processos me ensinou a começar pelo problema. Por isso, nos projetos em equipe, costumo ficar com a parte de entender o que precisa ser feito e garantir que funciona: pesquisa, requisitos, documentação e testes. Hoje estudo o CTFL (ISTQB) e quero crescer em QA, dados e IA.</p>
+        </div>
+        <div class="skills">
+          <div><h4>Linguagens e dados</h4><ul class="tags"><li>Python</li><li>C</li><li>Java</li><li>SQL</li><li>MySQL</li><li>DuckDB</li></ul></div>
+          <div><h4>Qualidade e engenharia</h4><ul class="tags"><li>Requisitos</li><li>Casos de teste</li><li>CTFL / ISTQB</li><li>UML · PlantUML</li><li>Scrum</li></ul></div>
+          <div><h4>Plataformas e ferramentas</h4><ul class="tags"><li>Salesforce</li><li>Git · GitHub</li><li>Jira</li><li>Figma</li><li>Notion</li><li>Streamlit</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section contact">
+      <span class="num">04</span>
+      <h2>Bora trocar uma ideia?</h2>
+      <p>Estou buscando estágio em QA, desenvolvimento ou dados, em Recife ou remoto.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://www.linkedin.com/in/larissa-almeida-94982919a" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <!-- TODO: troque pelo seu e-mail de contato -->
+        <a class="btn" href="mailto:SEU-EMAIL@gmail.com">E-mail</a>
+        <a class="btn" href="https://github.com/Larissalmeidaa" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+      <!-- Coloque os PDFs na pasta curriculo/ com esses nomes -->
+      <p class="cv">Currículo: <a href="curriculo/curriculo-qa.pdf" download>versão QA</a> · <a href="curriculo/curriculo-dev-dados.pdf" download>versão Dev/Dados</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="ano">2026</span> Larissa Almeida · feito em Recife 💜</p>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
