@@ -111,7 +111,7 @@ const EN = {
   "c1.role": "<b>My part:</b> I led Software Engineering &amp; QA: requirements, Vision and Architecture documents, test cases and validation. Managed in Jira.",
   "c2.win": "🏆 1st place",
   "c2.desc": "Healthcare Welcoming and Governance platform that helps the LGBTQIAPN+ community find inclusive health professionals, with search, booking and trustworthy content.",
-  "c2.role": "<b>My part:</b> research on the community's pain points, personas and competitor analysis, organized in a shared Notion.",
+  "c2.role": "<b>My part:</b> research on the community's pain points, the 3 personas and the competitor analysis, organized in a shared Notion.",
   "c3.ctx": "Porto Digital &amp; Capgemini residency",
   "c3.desc": "Smart management of regional campaigns and leads on Salesforce: geographic validation with the ViaCEP API, budget governance and speed-to-lead to raise sales conversion across cities.",
   "c3.role": "<b>My part:</b> team development on the Salesforce platform, with agile management in Jira.",

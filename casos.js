@@ -37,31 +37,40 @@ window.CASOS = {
   },
 
   "gags": {
-    file: "gags.tsx", cover: "img/projetos/gags-1.jpg", repo: "https://github.com/alicessena/GAGSHackVibe", site: "https://gag-hackavibe.vercel.app",
+    file: "gags.tsx", cover: "img/mockups/gags.jpg", repo: "https://github.com/alicessena/GAGSHackVibe", site: "https://gag-hackavibe.vercel.app",
     stack: ["React", "TypeScript", "Tailwind", "Vibe coding", "Notion"],
     pt: {
       tag: "Hackathon · Vibe Hack Queer · CIn UFPE · 2026",
-      title: "GAGS: saúde que acolhe.",
-      tagline: "Gestão de Acolhimento e Governança em Saúde. Uma camada de confiança entre pessoas LGBTQIAPN+ e o sistema de saúde. Projeto vencedor do hackathon.",
+      title: "GAGS: cuidado pra viver com orgulho e segurança.",
+      tagline: "Gestão de Acolhimento e Governança em Saúde. Uma plataforma que conecta a comunidade LGBTQIAPN+ a profissionais e clínicas preparados, com agendamento simples, informação confiável e respeito à privacidade. Projeto vencedor do hackathon.",
       meta: { ctx: "Vibe Hack Queer, hackathon de vibe coding do CIn UFPE", role: "Pesquisa, personas e concorrentes", time: "Junho de 2026 · em equipe", status: "🏆 1º lugar" },
-      problem: { t: "Muita gente deixa de cuidar da saúde por medo.", p: "Pessoas LGBTQIAPN+ muitas vezes não procuram atendimento por medo de discriminação, despreparo profissional ou exposição de dados sensíveis. O problema não é falta de serviço, é falta de confiança." },
-      solution: { t: "Encontrar quem acolhe, com segurança.", p: "Um protótipo navegável que conecta pacientes a profissionais e serviços preparados pra atender a comunidade.", items: ["Busca de profissionais com filtros de experiência inclusiva", "Perfis com pronomes, avaliações e tags de inclusão", "Agendamento simulado em etapas", "Mapa de serviços e biblioteca de saúde (PrEP, hormonioterapia, saúde mental e direitos)"] },
-      mine: { t: "Minha parte: entender a dor antes da tela.", items: ["Na véspera, pesquisei com o time dores da comunidade em saúde, trabalho e segurança, antes mesmo de saber o tema", "Construí as personas e a análise de concorrentes", "Organizei toda a pesquisa num Notion compartilhado, que guiou as decisões do time", "Ajudei a testar se o tema aguentava as perguntas da banca"] },
-      results: { t: "Primeiro hackathon, primeiro lugar.", p: "A banca recebeu o pitch muito bem, sem dúvidas sobre a proposta. Uma das juradas, mulher trans, contou sua própria experiência de preconceito na saúde e incentivou o time a levar a ideia adiante.", stats: [["1º", "lugar no Vibe Hack Queer"], ["1º", "hackathon que participei"]] },
-      gallery: "O time e o troféu"
+      problem: { t: "Muita gente deixa de cuidar da saúde por medo.", p: "A dificuldade de acesso a um atendimento seguro, acolhedor e confiável faz milhares de pessoas LGBT+ não procurarem tratamentos a que têm direito. Segundo dados da Fiocruz e do Ministério da Saúde, 62% das pessoas trans evitaram buscar saúde por medo de preconceito e 94% já sofreram discriminação no atendimento." },
+      solution: { t: "Acabar com a jornada fragmentada.", p: "Em vez de buscar informação em vários lugares e desistir no meio do caminho, a pessoa encontra o serviço certo, agenda direto e chega ao atendimento com segurança.", items: ["Busca de profissionais com índice de inclusão, pronomes e avaliações", "Especialidades como saúde mental, hormonização, PrEP e PEP", "Agendamento simples e mapa de serviços", "Biblioteca de saúde LGBTQIAPN+ revisada por profissionais", "Modelo de negócio em 4 frentes: B2C gratuito, B2B pra clínicas e operadoras, e B2G pra secretarias de saúde"] },
+      mine: { t: "Minha parte: entender a dor antes da tela.", items: ["Na véspera, pesquisei com o time dores da comunidade em saúde, trabalho e segurança, antes mesmo de saber o tema", "Criei as 3 personas: Gabriel (paciente), Dra. Mariana (endocrinologista) e Ana Paula (gestora da Secretaria de Saúde)", "Fiz a análise de concorrentes e mapeei as principais barreiras de acesso", "Organizei a pesquisa num Notion compartilhado, que guiou as decisões do time"] },
+      results: { t: "Primeiro hackathon, primeiro lugar.", p: "A banca recebeu o pitch muito bem. Uma das juradas, mulher trans, contou sua própria experiência de preconceito na saúde e incentivou o time a levar a ideia adiante.", stats: [["1º", "lugar no Vibe Hack Queer"], ["3", "personas criadas"], ["4", "frentes de negócio"]] },
+      gallery: "Telas, pesquisa e o troféu"
     },
     en: {
       tag: "Hackathon · Vibe Hack Queer · CIn UFPE · 2026",
-      title: "GAGS: healthcare that welcomes.",
-      tagline: "Healthcare Welcoming and Governance. A trust layer between LGBTQIAPN+ people and the health system. Winning project of the hackathon.",
+      title: "GAGS: care to live with pride and safety.",
+      tagline: "Healthcare Welcoming and Governance. A platform connecting the LGBTQIAPN+ community to prepared professionals and clinics, with simple booking, trustworthy information and privacy. Winning project of the hackathon.",
       meta: { ctx: "Vibe Hack Queer, CIn UFPE's vibe coding hackathon", role: "Research, personas and competitors", time: "June 2026 · team project", status: "🏆 1st place" },
-      problem: { t: "Many people skip healthcare out of fear.", p: "LGBTQIAPN+ people often avoid care because of discrimination, unprepared professionals or exposure of sensitive data. The problem isn't a lack of services, it's a lack of trust." },
-      solution: { t: "Finding who welcomes you, safely.", p: "A clickable prototype connecting patients to professionals and services ready to care for the community.", items: ["Professional search with inclusive-care filters", "Profiles with pronouns, reviews and inclusion tags", "Step-by-step simulated booking", "Services map and health library (PrEP, hormone therapy, mental health and rights)"] },
-      mine: { t: "My part: understanding the pain before the screens.", items: ["The day before, I researched the community's pain points in health, work and safety with the team, before we even knew the theme", "Built the personas and the competitor analysis", "Organized all research in a shared Notion that guided the team's decisions", "Helped stress-test whether the theme would hold up to the judges' questions"] },
-      results: { t: "First hackathon, first place.", p: "The judges received the pitch very well. One of them, a trans woman, shared her own experience of prejudice in healthcare and encouraged the team to take the idea further.", stats: [["1st", "place at Vibe Hack Queer"], ["1st", "hackathon I joined"]] },
-      gallery: "The team and the trophy"
+      problem: { t: "Many people skip healthcare out of fear.", p: "The lack of safe, welcoming and trustworthy care keeps thousands of LGBT+ people from treatments they're entitled to. According to Fiocruz and Brazil's Ministry of Health, 62% of trans people avoided seeking care for fear of prejudice and 94% have faced discrimination in care." },
+      solution: { t: "Ending the fragmented journey.", p: "Instead of searching in many places and giving up halfway, people find the right service, book directly and arrive safely.", items: ["Professional search with an inclusion index, pronouns and reviews", "Specialties like mental health, hormone therapy, PrEP and PEP", "Simple booking and a services map", "LGBTQIAPN+ health library reviewed by professionals", "Business model on 4 fronts: free B2C, B2B for clinics and insurers, and B2G for health departments"] },
+      mine: { t: "My part: understanding the pain before the screens.", items: ["The day before, I researched the community's pain points in health, work and safety, before we even knew the theme", "Created the 3 personas: Gabriel (patient), Dr. Mariana (endocrinologist) and Ana Paula (health department manager)", "Did the competitor analysis and mapped the main access barriers", "Organized the research in a shared Notion that guided the team's decisions"] },
+      results: { t: "First hackathon, first place.", p: "The judges received the pitch very well. One of them, a trans woman, shared her own experience of prejudice in healthcare and encouraged the team to take the idea further.", stats: [["1st", "place at Vibe Hack Queer"], ["3", "personas created"], ["4", "business fronts"]] },
+      gallery: "Screens, research and the trophy"
     },
     shots: [
+      ["img/mockups/gags.jpg", "A plataforma GAG", "The GAG platform"],
+      ["img/casos/gags-site.jpg", "Página inicial", "Home page"],
+      ["img/casos/gags-tela-profissionais.jpg", "Profissionais recomendados", "Recommended professionals"],
+      ["img/casos/gags-tela-especialidades.jpg", "Especialidades", "Specialties"],
+      ["img/casos/gags-tela-saude.jpg", "Biblioteca de saúde", "Health library"],
+      ["img/casos/gags-personas.jpg", "As personas que eu criei", "The personas I created"],
+      ["img/casos/gags-barreiras.jpg", "Principais barreiras", "Main barriers"],
+      ["img/casos/gags-concorrencia.jpg", "Análise de concorrentes", "Competitor analysis"],
+      ["img/casos/gags-modelos.jpg", "Modelos de negócio", "Business models"],
       ["img/projetos/gags-1.jpg", "Equipe com o troféu", "Team with the trophy"],
       ["img/projetos/gags-2.jpg", "Eu e o troféu de 1º lugar", "Me and the 1st place trophy"]
     ]
