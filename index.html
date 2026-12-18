@@ -11,8 +11,8 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23120b24'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%23F0ABFC' font-family='Arial' font-weight='700'>L</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&family=Sora:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <canvas id="stars" aria-hidden="true"></canvas>
@@ -29,20 +29,24 @@
       <a href="#sobre"><i>03</i> <span data-i18n="nav3">Sobre</span></a>
       <a href="#contato"><i>04</i> <span data-i18n="nav4">Contato</span></a>
     </nav>
-    <div class="lang" role="group" aria-label="Idioma / Language">
+
+  </header>
+  <div class="lang lang-fixed" role="group" aria-label="Idioma / Language">
       <button data-lang="pt" class="on" aria-pressed="true">PT</button>
       <button data-lang="en" aria-pressed="false">EN</button>
     </div>
-  </header>
 
   <main id="conteudo">
     <!-- HERO -->
     <section class="hero" id="topo">
       <div class="hero-text">
         <p class="label"><span class="dot"></span> <span data-i18n="hero.label">portfólio · 2026</span></p>
-        <h1 class="name">Larissa<br>Almeida</h1>
-        <p class="lead" data-i18n="hero.lead">Software, dados e IA, <em>do problema ao produto.</em></p>
-        <p class="roles" data-i18n="hero.roles">ADS · CESAR School · Recife</p>
+        <div class="name-box">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          <h1 class="name">LARISSA</h1>
+        </div>
+        <p class="lead" data-i18n="hero.lead">do problema ao <em>produto.</em></p>
+        <p class="roles" data-i18n="hero.roles">QA · Dados · IA · Engenharia de Software</p>
 
         <div class="window intro">
           <div class="bar"><span class="dots"><b></b><b></b><b></b></span><span class="file">sobre.md</span></div>
@@ -55,16 +59,19 @@
         <div class="cta">
           <a class="btn primary" href="#projetos" data-i18n="cta.projects">Ver projetos →</a>
           <a class="btn" href="#contato" data-i18n="cta.talk">Falar comigo</a>
-          <a class="btn ghost" href="https://github.com/Larissalmeidaa" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/larissa-almeida-94982919a" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
       </div>
 
-      <div class="hero-photo">
-        <div class="orbit" aria-hidden="true"><span></span></div>
-        <div class="photo">
-          <span class="initials" aria-hidden="true">LA</span>
-          <img src="img/eu.jpg" alt="Foto de Larissa Almeida sorrindo, com o mar do Recife ao fundo" onerror="this.remove()">
-        </div>
+      <div class="hero-side">
+        <div class="orb" aria-hidden="true"><span class="ring"></span></div>
+        <nav class="side-nav" aria-label="Navegação">
+          <p class="label"><span class="dot pink"></span> <span data-i18n="navlabel">navegação</span></p>
+          <a href="#projetos"><i>01</i> <span data-i18n="nav1">Projetos</span></a>
+          <a href="#trajetoria"><i>02</i> <span data-i18n="nav2">Trajetória</span></a>
+          <a href="#sobre"><i>03</i> <span data-i18n="nav3">Sobre</span></a>
+          <a href="#contato"><i>04</i> <span data-i18n="nav4">Contato</span></a>
+        </nav>
       </div>
     </section>
 
@@ -317,14 +324,14 @@
         <li>
           <span class="when" data-i18n="d.dez">dez 2026</span>
           <b data-i18n="ev1.t">Hackathon de Artigo Científico Trilha Pós · Porto Digital</b>
-          <span data-i18n="ev1.d">Artigo em equipe sobre a influência da IA na autonomia e no desenvolvimento socioemocional de crianças.</span>
-          <img class="ev" src="img/eventos/trilha-pos.jpg" alt="Hackathon Trilha Pós" onload="this.classList.add('loaded')" onerror="this.remove()">
+          <span data-i18n="ev1.d">Artigo em equipe sobre a influência da IA na autonomia e no desenvolvimento socioemocional de crianças. Apresentei a pesquisa no Porto Digital.</span>
+          <div class="ev-row"><img class="ev" src="img/eventos/trilha-pos.jpg" alt="Larissa com a equipe e o orientador no Hackathon Trilha Pós" onload="this.classList.add('loaded')" onerror="this.remove()"><img class="ev wide" src="img/eventos/trilha-pos-apresentacao.jpg" alt="Larissa apresentando a pergunta de pesquisa da equipe sobre IA e crianças no Porto Digital" onload="this.classList.add('loaded')" onerror="this.remove()"></div>
         </li>
         <li>
           <span class="when" data-i18n="d.nov">nov 2026</span>
           <b>REC'n'Play</b>
           <span data-i18n="ev2.d">Participante no maior festival de tecnologia e economia criativa do Recife.</span>
-          <img class="ev" src="img/eventos/recnplay.jpg" alt="Larissa no REC'n'Play" onload="this.classList.add('loaded')" onerror="this.remove()">
+          <div class="ev-row"><img class="ev" src="img/eventos/recnplay.jpg" alt="Larissa com colegas e professor da CESAR School no REC'n'Play" onload="this.classList.add('loaded')" onerror="this.remove()"><img class="ev wide" src="img/eventos/recnplay-2.jpg" alt="Painel Desafios do EAD em tempos de IA no REC'n'Play" onload="this.classList.add('loaded')" onerror="this.remove()"></div>
         </li>
         <li>
           <span class="when">2026</span>
@@ -336,7 +343,7 @@
           <span class="when" data-i18n="d.set">set 2026</span>
           <b data-i18n="ev4.t">Staff voluntária · Mangue Bit</b>
           <span data-i18n="ev4.d">Apoio no credenciamento e na organização do evento de tecnologia.</span>
-          <img class="ev wide" src="img/eventos/mangue-bit.jpg" alt="Larissa com a equipe de staff no credenciamento do Mangue Bit" onload="this.classList.add('loaded')" onerror="this.remove()">
+          <div class="ev-row"><img class="ev" src="img/eventos/mangue-bit-2.jpg" alt="Selfie de Larissa com o crachá de staff do Mangue Bit" onload="this.classList.add('loaded')" onerror="this.remove()"><img class="ev wide" src="img/eventos/mangue-bit.jpg" alt="Larissa com a equipe de staff no credenciamento do Mangue Bit" onload="this.classList.add('loaded')" onerror="this.remove()"></div>
         </li>
         <li>
           <span class="when" data-i18n="d.set">set 2026</span>
@@ -353,7 +360,7 @@
           <span class="when" data-i18n="d.ago">ago 2026</span>
           <b>Make-A-Thon · Friends of Figma Recife</b>
           <span data-i18n="ev7.d">Time The Bumpers: criamos a marca fictícia Araguaia e o carro Harpia.</span>
-          <img class="ev" src="img/eventos/makeathon.jpg" alt="Make-A-Thon Friends of Figma" onload="this.classList.add('loaded')" onerror="this.remove()">
+          <img class="ev wide" src="img/eventos/makeathon.jpg" alt="Time The Bumpers no Make-A-Thon Friends of Figma, segurando o notebook com a página do carro Harpia" onload="this.classList.add('loaded')" onerror="this.remove()">
         </li>
         <li>
           <span class="when" data-i18n="d.jun">jun 2026</span>
@@ -382,21 +389,28 @@
         <h2 data-i18n="s.title">Tecnologia, pessoas e um recomeço</h2>
       </div>
       <div class="about">
-        <div class="window">
-          <div class="bar"><span class="dots"><b></b><b></b><b></b></span><span class="file">historia.txt</span></div>
-          <div class="win-body about-text">
-            <p data-i18n="s.p1">Oi! Sou a Larissa. Vim do interior e trabalhava na área administrativa e com atendimento digital como freelancer. Decidi mudar de rota: fiz o vestibular da CESAR School, passei e me mudei pra Recife pra estudar tecnologia.</p>
-            <p data-i18n="s.p2">Lidar com pessoas e processos me ensinou a começar pelo problema. Por isso, nos projetos em equipe, costumo ficar com a parte de entender o que precisa ser feito e garantir que funciona: pesquisa, requisitos, documentação e testes. Hoje estudo o CTFL (ISTQB) e quero crescer em QA, dados e IA.</p>
+        <div class="arch-wrap">
+          <span class="orbit-line o1" aria-hidden="true"></span>
+          <span class="orbit-line o2" aria-hidden="true"></span>
+          <div class="arch">
+            <img src="img/eu.jpg" alt="Foto de Larissa Almeida sorrindo, com o mar do Recife ao fundo">
           </div>
+          <span class="chip-float c1">QA</span>
+          <span class="chip-float c2">CESAR School</span>
+          <span class="chip-float c3" data-i18n="chip3">Dados &amp; IA</span>
+          <span class="spark" aria-hidden="true"></span>
         </div>
-        <div class="window">
-          <div class="bar"><span class="dots"><b></b><b></b><b></b></span><span class="file">skills.json</span></div>
-          <div class="win-body skills">
-            <div><h4 data-i18n="sk1">linguagens e dados</h4><ul class="tags"><li>Python</li><li>C</li><li>Java</li><li>SQL</li><li>MySQL</li><li>DuckDB</li></ul></div>
-            <div><h4 data-i18n="sk2">qualidade e engenharia</h4><ul class="tags"><li>Requisitos</li><li>Casos de teste</li><li>CTFL / ISTQB</li><li>UML · PlantUML</li><li>Scrum</li></ul></div>
-            <div><h4 data-i18n="sk3">plataformas e ferramentas</h4><ul class="tags"><li>Salesforce</li><li>Git · GitHub</li><li>Jira</li><li>Figma</li><li>Notion</li><li>Streamlit</li></ul></div>
-          </div>
+        <div class="about-text">
+          <p class="quote" data-i18n="s.quote">Antes da tecnologia, eu trabalhava com rotinas administrativas e atendimento. Foi lidando com pessoas e processos que percebi que queria construir as ferramentas, e não só usar.</p>
+          <p data-i18n="s.p1">Oi, meu nome é <b>Larissa Almeida</b>! Vim do interior, fiz o vestibular da CESAR School, passei e me mudei pra Recife pra estudar Análise e Desenvolvimento de Sistemas. Passei pela residência do Porto Digital com a Capgemini e a Prefeitura do Recife.</p>
+          <p data-i18n="s.p2">Nos projetos em equipe, costumo ficar com a parte de entender o problema e garantir que a solução funciona: pesquisa, requisitos, documentação e testes. Hoje estudo o CTFL (ISTQB) e quero crescer em QA, dados e IA.</p>
         </div>
+      </div>
+      <div class="skill-grid">
+        <div class="skill-card"><h4><span class="sd" style="--c:#F472B6"></span><span data-i18n="sk1">Qualidade &amp; requisitos</span></h4><ul class="tags"><li>Casos de teste</li><li>CTFL / ISTQB</li><li>Requisitos</li><li>Documento de Visão</li><li>UML · PlantUML</li><li>Bug tracking</li></ul></div>
+        <div class="skill-card"><h4><span class="sd" style="--c:#C4B5FD"></span><span data-i18n="sk2">Pesquisa &amp; produto</span></h4><ul class="tags"><li>Personas</li><li>Análise de concorrentes</li><li>Pesquisa de campo</li><li>Pitch</li><li>Acessibilidade · WCAG</li></ul></div>
+        <div class="skill-card"><h4><span class="sd" style="--c:#7DD3FC"></span><span data-i18n="sk3">Desenvolvimento &amp; dados</span></h4><ul class="tags"><li>Python</li><li>C</li><li>Java</li><li>SQL</li><li>MySQL</li><li>DuckDB</li><li>Salesforce</li><li>Streamlit</li></ul></div>
+        <div class="skill-card"><h4><span class="sd" style="--c:#86EFAC"></span><span data-i18n="sk4">Ferramentas</span></h4><ul class="tags"><li>Git</li><li>GitHub</li><li>Jira</li><li>Linear</li><li>Figma</li><li>Notion</li><li>Claude</li></ul></div>
       </div>
     </section>
 
@@ -421,6 +435,6 @@
     <a href="#topo" data-i18n="top">Voltar ao topo ↑</a>
   </footer>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>

@@ -82,8 +82,13 @@ if ("IntersectionObserver" in window && !reduce) {
   els.forEach((el) => { el.classList.add("reveal"); io.observe(el); });
 }
 
+/* ---------- Barra do topo aparece depois do hero ---------- */
+const topbar = document.querySelector(".topbar");
+const onScrollBar = () => topbar && topbar.classList.toggle("show", scrollY > innerHeight * 0.6 || !document.querySelector(".hero"));
+addEventListener("scroll", onScrollBar, { passive: true }); onScrollBar();
+
 /* ---------- Menu: destaca a seção atual ---------- */
-const links = [...document.querySelectorAll('.nav a[href^="#"]')];
+const links = [...document.querySelectorAll('.nav a[href^="#"], .side-nav a')];
 const secs = links.map((a) => document.querySelector(a.getAttribute("href")));
 addEventListener("scroll", () => {
   let cur = -1;
@@ -96,8 +101,8 @@ const EN = {
   "skip": "Skip to content",
   "nav1": "Projects", "nav2": "Journey", "nav3": "About", "nav4": "Contact",
   "hero.label": "portfolio · 2026",
-  "hero.lead": "Software, data and AI, <em>from problem to product.</em>",
-  "hero.roles": "Systems Analysis &amp; Development · CESAR School · Recife, Brazil",
+  "hero.lead": "from problem to <em>product.</em>",
+  "hero.roles": "QA · Data · AI · Software Engineering", "navlabel": "navigation", "chip3": "Data &amp; AI",
   "hero.intro": "I turn real problems into software, mostly with data and AI. I've been through hackathons, the Porto Digital residency and team projects, usually owning requirements, research and quality.",
   "hero.status": "Looking for an internship · QA, Dev or Data",
   "cta.projects": "See projects →", "cta.talk": "Get in touch",
@@ -139,7 +144,7 @@ const EN = {
   "e3.t": "Short courses", "e3.d": "AI in Practice (24h) and Full Stack training: logic with Java and MySQL databases.",
   "t.events": "Events and community",
   "d.dez": "dec 2026", "d.nov": "nov 2026", "d.set": "sep 2026", "d.ago": "aug 2026", "d.jun": "jun 2026", "d.mai": "may 2026", "d.always": "ongoing",
-  "ev1.t": "Trilha Pós Scientific Paper Hackathon · Porto Digital", "ev1.d": "Team paper on how AI affects children's autonomy and social-emotional development.",
+  "ev1.t": "Trilha Pós Scientific Paper Hackathon · Porto Digital", "ev1.d": "Team paper on how AI affects children's autonomy and social-emotional development. I presented the research at Porto Digital.",
   "ev2.d": "Attended Recife's biggest technology and creative economy festival.",
   "ev3.d": "Built Azul CRM with Nathalia Lima.",
   "ev4.t": "Volunteer staff · Mangue Bit", "ev4.d": "Helped with check-in and organization at the tech event.",
@@ -150,9 +155,10 @@ const EN = {
   "ev9.t": "Volunteer staff · CESAR Beat", "ev9.d": "Volunteered at CESAR School's event.",
   "ev10.d": "Support network for women studying tech across several universities.",
   "s.label": "about", "s.title": "Tech, people and a fresh start",
-  "s.p1": "Hi! I'm Larissa. I'm from the countryside and used to work in administration and freelance digital customer service. I decided to change course: I took CESAR School's entrance exam, got in and moved to Recife to study technology.",
-  "s.p2": "Working with people and processes taught me to start from the problem. That's why, in team projects, I usually take on understanding what needs to be built and making sure it works: research, requirements, documentation and testing. I'm currently studying for the CTFL (ISTQB) and want to grow in QA, data and AI.",
-  "sk1": "languages and data", "sk2": "quality and engineering", "sk3": "platforms and tools",
+  "s.quote": "Before tech, I worked with administrative routines and customer service. Dealing with people and processes made me realize I wanted to build the tools, not just use them.",
+  "s.p1": "Hi, I'm <b>Larissa Almeida</b>! I'm from the countryside, took CESAR School's entrance exam, got in and moved to Recife to study Systems Analysis and Development. I was part of the Porto Digital residency with Capgemini and Recife City Hall.",
+  "s.p2": "In team projects, I usually take on understanding the problem and making sure the solution works: research, requirements, documentation and testing. I'm studying for the CTFL (ISTQB) and want to grow in QA, data and AI.",
+  "sk1": "Quality &amp; requirements", "sk2": "Research &amp; product", "sk3": "Development &amp; data", "sk4": "Tools",
   "ct.label": "contact", "ct.title": "Let's talk?", "ct.sub": "I'm looking for an internship in QA, development or data, in Recife or remote.",
   "ct.cv": "Resume:", "ct.cvqa": "QA version", "ct.cvdev": "Dev/Data version",
   "foot": "made in Recife 💜", "top": "Back to top ↑", "case": "Read case study →", "backall": "← All projects"
@@ -160,7 +166,7 @@ const EN = {
 const TAGS_EN = {
   "Pesquisa": "Research", "Saúde": "Health", "Requisitos": "Requirements", "Dados": "Data",
   "Setor público": "Public sector", "ODS 3 e 11": "SDG 3 & 11", "Acessibilidade": "Accessibility",
-  "Dados abertos": "Open data", "Cidade": "Cities", "Casos de teste": "Test cases"
+  "Dados abertos": "Open data", "Cidade": "Cities", "Casos de teste": "Test cases", "Documento de Visão": "Vision document", "Análise de concorrentes": "Competitor analysis", "Pesquisa de campo": "Field research", "Acessibilidade · WCAG": "Accessibility · WCAG"
 };
 const PT = {};
 document.querySelectorAll("[data-i18n]").forEach((el) => { PT[el.dataset.i18n + "|" + [...document.querySelectorAll(`[data-i18n="${el.dataset.i18n}"]`)].indexOf(el)] = el.innerHTML; });
