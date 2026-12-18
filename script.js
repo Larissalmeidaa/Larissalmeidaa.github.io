@@ -83,7 +83,7 @@ if ("IntersectionObserver" in window && !reduce) {
 }
 
 /* ---------- Menu: destaca a seção atual ---------- */
-const links = [...document.querySelectorAll(".nav a")];
+const links = [...document.querySelectorAll('.nav a[href^="#"]')];
 const secs = links.map((a) => document.querySelector(a.getAttribute("href")));
 addEventListener("scroll", () => {
   let cur = -1;
@@ -155,7 +155,7 @@ const EN = {
   "sk1": "languages and data", "sk2": "quality and engineering", "sk3": "platforms and tools",
   "ct.label": "contact", "ct.title": "Let's talk?", "ct.sub": "I'm looking for an internship in QA, development or data, in Recife or remote.",
   "ct.cv": "Resume:", "ct.cvqa": "QA version", "ct.cvdev": "Dev/Data version",
-  "foot": "made in Recife 💜", "top": "Back to top ↑"
+  "foot": "made in Recife 💜", "top": "Back to top ↑", "case": "Read case study →", "backall": "← All projects"
 };
 const TAGS_EN = {
   "Pesquisa": "Research", "Saúde": "Health", "Requisitos": "Requirements", "Dados": "Data",
@@ -181,7 +181,98 @@ function setLang(lang) {
     b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
   });
   try { localStorage.setItem("idioma", lang); } catch (e) {}
+  if (window.renderCase) window.renderCase(lang);
 }
+/* ---------- Página de estudo de caso ---------- */
+if (window.CASOS && document.getElementById("caso")) {
+  const slug = new URLSearchParams(location.search).get("p");
+  const ordem = window.CASOS_ORDEM;
+  const C = window.CASOS[slug] || window.CASOS[ordem[0]];
+  const key = window.CASOS[slug] ? slug : ordem[0];
+  const L = {
+    pt: { back: "← Projetos", ctx: "Contexto", role: "Meu papel", time: "Quando", status: "Status", stack: "Tecnologias", repo: "Repositório ↗", site: "Ver online ↗", next: "Próximo projeto", problem: "o problema", solution: "a solução", mine: "minha parte", results: "resultados", gallery: "telas e bastidores", click: "Clique nas imagens pra ampliar" },
+    en: { back: "← Projects", ctx: "Context", role: "My role", time: "When", status: "Status", stack: "Tech", repo: "Repository ↗", site: "Live ↗", next: "Next project", problem: "the problem", solution: "the solution", mine: "my part", results: "results", gallery: "screens and behind the scenes", click: "Click the images to enlarge" }
+  };
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  window.renderCase = (lang) => {
+    const d = C[lang] || C.pt, l = L[lang] || L.pt, isEn = lang === "en";
+    const nextKey = ordem[(ordem.indexOf(key) + 1) % ordem.length];
+    const N = window.CASOS[nextKey], Nd = N[lang] || N.pt;
+    document.title = `${d.title.split(":")[0]} · Larissa Almeida`;
+    const num = (n, t) => `<p class="label"><i>${String(n).padStart(2, "0")}</i> / <span>${t}</span></p>`;
+    document.getElementById("caso").innerHTML = `
+      <section class="case-hero">
+        <a class="back" href="index.html#projetos">${l.back}</a>
+        <p class="label"><span class="dot"></span> ${esc(d.tag)}</p>
+        <h1 class="case-title">${esc(d.title)}</h1>
+        <p class="case-tagline">${esc(d.tagline)}</p>
+        <div class="window case-cover${C.light ? " light" : ""}">
+          <div class="bar"><span class="dots"><b></b><b></b><b></b></span><span class="file">${C.file}</span></div>
+          <img src="${C.cover}" alt="" data-lb="0">
+        </div>
+        <dl class="meta">
+          <div><dt>${l.ctx}</dt><dd>${esc(d.meta.ctx)}</dd></div>
+          <div><dt>${l.role}</dt><dd>${esc(d.meta.role)}</dd></div>
+          <div><dt>${l.time}</dt><dd>${esc(d.meta.time)}</dd></div>
+          <div><dt>${l.status}</dt><dd>${esc(d.meta.status)}</dd></div>
+        </dl>
+        <div class="case-links">
+          ${C.site ? `<a class="btn primary" href="${C.site}" target="_blank" rel="noopener">${l.site}</a>` : ""}
+          ${C.repo ? `<a class="btn" href="${C.repo}" target="_blank" rel="noopener">${l.repo}</a>` : ""}
+        </div>
+      </section>
+
+      <section class="case-sec split">
+        <div>${num(1, l.problem)}<h2>${esc(d.problem.t)}</h2></div>
+        <p class="big">${esc(d.problem.p)}</p>
+      </section>
+
+      <section class="case-sec">
+        ${num(2, l.solution)}<h2>${esc(d.solution.t)}</h2>
+        <p class="big narrow">${esc(d.solution.p)}</p>
+        <ol class="steps">${d.solution.items.map((it, i) => `<li class="window"><span class="n">${String(i + 1).padStart(2, "0")}</span><p>${esc(it)}</p></li>`).join("")}</ol>
+      </section>
+
+      <section class="case-sec split">
+        <div>${num(3, l.mine)}<h2>${esc(d.mine.t)}</h2></div>
+        <ul class="mine">${d.mine.items.map((it) => `<li>${esc(it)}</li>`).join("")}</ul>
+      </section>
+
+      <section class="case-sec">
+        ${num(4, l.gallery)}<h2>${esc(d.gallery)}</h2>
+        <p class="hint">${l.click}</p>
+        <div class="gallery${C.light ? " light" : ""}">${C.shots.map((s, i) => `<figure class="window"><button class="shot" data-lb="${i}" aria-label="${esc(isEn ? s[2] : s[1])}"><img src="${s[0]}" alt="${esc(isEn ? s[2] : s[1])}" loading="lazy"></button><figcaption>${esc(isEn ? s[2] : s[1])}</figcaption></figure>`).join("")}</div>
+      </section>
+
+      <section class="case-sec">
+        ${num(5, l.results)}<h2>${esc(d.results.t)}</h2>
+        <p class="big narrow">${esc(d.results.p)}</p>
+        <ul class="stats">${d.results.stats.map((s) => `<li class="window"><strong>${esc(s[0])}</strong><span>${esc(s[1])}</span></li>`).join("")}</ul>
+        <p class="label stack-label">${l.stack}</p>
+        <ul class="tags">${C.stack.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
+      </section>
+
+      <a class="window next-case" href="caso.html?p=${nextKey}">
+        <span class="label">${l.next} →</span>
+        <strong>${esc(Nd.title.split(":")[0])}</strong>
+        <img src="${N.cover}" alt="" loading="lazy">
+      </a>`;
+    // lightbox
+    const lb = document.getElementById("lightbox"), lbImg = lb.querySelector("img"), lbCap = lb.querySelector("figcaption");
+    let cur = 0;
+    const show = (i) => { cur = (i + C.shots.length) % C.shots.length; const s = C.shots[cur]; lbImg.src = s[0]; lbImg.alt = isEn ? s[2] : s[1]; lbCap.textContent = isEn ? s[2] : s[1]; };
+    const open = (i) => { show(i); lb.hidden = false; document.body.style.overflow = "hidden"; lb.querySelector(".lb-close").focus(); };
+    const close = () => { lb.hidden = true; document.body.style.overflow = ""; };
+    document.querySelectorAll("#caso [data-lb]").forEach((el) => el.addEventListener("click", () => open(+el.dataset.lb)));
+    lb.querySelector(".lb-close").onclick = close;
+    lb.querySelector(".lb-prev").onclick = () => show(cur - 1);
+    lb.querySelector(".lb-next").onclick = () => show(cur + 1);
+    lb.onclick = (e) => { if (e.target === lb) close(); };
+    document.onkeydown = (e) => { if (lb.hidden) return; if (e.key === "Escape") close(); if (e.key === "ArrowLeft") show(cur - 1); if (e.key === "ArrowRight") show(cur + 1); };
+  };
+  window.renderCase("pt");
+}
+
 document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
 try { if (localStorage.getItem("idioma") === "en") setLang("en"); } catch (e) {}
 

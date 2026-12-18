@@ -1,0 +1,230 @@
+/* Conteúdo dos estudos de caso (PT e EN).
+   Pra editar um texto, procure o projeto pelo "slug" e mude o campo. */
+window.CASOS = {
+  "ai-safety": {
+    file: "ai-safety.c", cover: "img/projetos/ai-safety-1.jpg", repo: "https://github.com/vdornelass/pi2-squad-e7",
+    stack: ["C99", "Raylib", "Haskell", "Jira", "GitHub Actions"],
+    pt: {
+      tag: "Projeto Integrador · CESAR School · 2026.2",
+      title: "AI Safety: alinhar uma IA antes que seja tarde.",
+      tagline: "Jogo educativo em que você é uma AI Safety Engineer e precisa reprogramar o modelo AURA-67 com diretrizes éticas antes de um colapso.",
+      meta: { ctx: "Projeto Integrador do 2º período, 5 disciplinas", role: "Líder de Engenharia de Software & QA", time: "2026.2 · squad de 8 pessoas", status: "Concluído · release v2.0.0" },
+      problem: { t: "IA é tema de todo dia, mas pouca gente entende os riscos.", p: "O desafio do semestre era criar um jogo que ensinasse alfabetização em IA. Escolhemos falar de alinhamento: viés nos dados, alucinações, prompt injection e perda de supervisão humana, de um jeito que desse pra sentir na prática." },
+      solution: { t: "Um jogo de ação e digitação em 3 fases.", p: "O jogador desvia de ataques da AURA-67 e digita diretrizes éticas no terminal pra elevar o Índice de Alinhamento de 0% a 100%. Cada fase é um risco real de IA.", items: ["Fase 1: viés nos dados e alucinações", "Fase 2: jailbreaks e prompt injection, que invertem os controles", "Fase 3: convergência instrumental e perda de supervisão humana", "Ranking, progresso salvo e relatório final de alinhamento"] },
+      mine: { t: "Minha parte: engenharia e qualidade.", items: ["Liderei a frente de Engenharia de Software (FDS) e fui a aprovadora dessa frente na matriz RACI", "Levantei requisitos funcionais e não funcionais e escrevi o Documento de Visão e Arquitetura", "Fui responsável pelas histórias US04, US05 e US06 (efeitos adversariais, terminal de diretrizes e validação de digitação em tempo real), com diagramas de atividades", "Defini casos de teste a partir dos critérios 3Cs do Jira e acompanhei os bugs até o reteste"] },
+      results: { t: "Do caos ao 100% de testes passando.", p: "Os testes de sistema eram escritos a partir dos critérios de cada card, executados com o jogo rodando e gravados em vídeo. Toda falha virava issue e só fechava depois de reteste.", stats: [["67", "casos de teste em 3 sprints"], ["27/27", "passaram na sprint final"], ["20", "histórias de usuário rastreadas"]] },
+      gallery: "Telas e bastidores"
+    },
+    en: {
+      tag: "Capstone project · CESAR School · 2026.2",
+      title: "AI Safety: aligning an AI before it's too late.",
+      tagline: "Educational game where you're an AI Safety Engineer who must reprogram the AURA-67 model with ethical directives before it collapses.",
+      meta: { ctx: "2nd-semester capstone across 5 courses", role: "Software Engineering & QA Lead", time: "2026.2 · squad of 8", status: "Completed · release v2.0.0" },
+      problem: { t: "AI is everywhere, but few people understand the risks.", p: "The semester challenge was a game that teaches AI literacy. We chose alignment: data bias, hallucinations, prompt injection and loss of human oversight, in a way you can actually feel." },
+      solution: { t: "An action-and-typing game in 3 phases.", p: "The player dodges AURA-67's attacks and types ethical directives into a terminal to raise the Alignment Index from 0% to 100%. Each phase is a real AI risk.", items: ["Phase 1: data bias and hallucinations", "Phase 2: jailbreaks and prompt injection, which invert the controls", "Phase 3: instrumental convergence and loss of human oversight", "Leaderboard, saved progress and a final alignment report"] },
+      mine: { t: "My part: engineering and quality.", items: ["Led Software Engineering and was the accountable approver for it in the RACI matrix", "Gathered functional and non-functional requirements and wrote the Vision and Architecture document", "Owned user stories US04, US05 and US06 (adversarial effects, directive terminal and real-time typing validation), with activity diagrams", "Wrote test cases from the Jira 3Cs criteria and tracked bugs until retest"] },
+      results: { t: "From chaos to 100% of tests passing.", p: "System tests came from each card's criteria, were run with the full game and recorded on video. Every failure became an issue and was only closed after a retest.", stats: [["67", "test cases over 3 sprints"], ["27/27", "passed in the final sprint"], ["20", "traced user stories"]] },
+      gallery: "Screens and behind the scenes"
+    },
+    shots: [
+      ["img/projetos/ai-safety-1.jpg", "Fase 1 · alerta de prompt injection", "Phase 1 · prompt injection alert"],
+      ["img/projetos/ai-safety-2.jpg", "Fase 2 · erro de sintaxe e ataques", "Phase 2 · syntax error and attacks"],
+      ["img/casos/ai-safety-fase3.jpg", "Fase 3 · context drift", "Phase 3 · context drift"],
+      ["img/casos/ai-safety-diagrama.jpg", "Diagrama de atividades da US05, que eu fiz", "US05 activity diagram, made by me"],
+      ["img/casos/ai-safety-bugs.jpg", "Bug tracker da sprint 03", "Sprint 03 bug tracker"]
+    ]
+  },
+
+  "gags": {
+    file: "gags.tsx", cover: "img/projetos/gags-1.jpg", repo: "https://github.com/alicessena/GAGSHackVibe", site: "https://gag-hackavibe.vercel.app",
+    stack: ["React", "TypeScript", "Tailwind", "Vibe coding", "Notion"],
+    pt: {
+      tag: "Hackathon · Vibe Hack Queer · CIn UFPE · 2026",
+      title: "GAGS: saúde que acolhe.",
+      tagline: "Gestão de Acolhimento e Governança em Saúde. Uma camada de confiança entre pessoas LGBTQIAPN+ e o sistema de saúde. Projeto vencedor do hackathon.",
+      meta: { ctx: "Vibe Hack Queer, hackathon de vibe coding do CIn UFPE", role: "Pesquisa, personas e concorrentes", time: "Junho de 2026 · em equipe", status: "🏆 1º lugar" },
+      problem: { t: "Muita gente deixa de cuidar da saúde por medo.", p: "Pessoas LGBTQIAPN+ muitas vezes não procuram atendimento por medo de discriminação, despreparo profissional ou exposição de dados sensíveis. O problema não é falta de serviço, é falta de confiança." },
+      solution: { t: "Encontrar quem acolhe, com segurança.", p: "Um protótipo navegável que conecta pacientes a profissionais e serviços preparados pra atender a comunidade.", items: ["Busca de profissionais com filtros de experiência inclusiva", "Perfis com pronomes, avaliações e tags de inclusão", "Agendamento simulado em etapas", "Mapa de serviços e biblioteca de saúde (PrEP, hormonioterapia, saúde mental e direitos)"] },
+      mine: { t: "Minha parte: entender a dor antes da tela.", items: ["Na véspera, pesquisei com o time dores da comunidade em saúde, trabalho e segurança, antes mesmo de saber o tema", "Construí as personas e a análise de concorrentes", "Organizei toda a pesquisa num Notion compartilhado, que guiou as decisões do time", "Ajudei a testar se o tema aguentava as perguntas da banca"] },
+      results: { t: "Primeiro hackathon, primeiro lugar.", p: "A banca recebeu o pitch muito bem, sem dúvidas sobre a proposta. Uma das juradas, mulher trans, contou sua própria experiência de preconceito na saúde e incentivou o time a levar a ideia adiante.", stats: [["1º", "lugar no Vibe Hack Queer"], ["1º", "hackathon que participei"]] },
+      gallery: "O time e o troféu"
+    },
+    en: {
+      tag: "Hackathon · Vibe Hack Queer · CIn UFPE · 2026",
+      title: "GAGS: healthcare that welcomes.",
+      tagline: "Healthcare Welcoming and Governance. A trust layer between LGBTQIAPN+ people and the health system. Winning project of the hackathon.",
+      meta: { ctx: "Vibe Hack Queer, CIn UFPE's vibe coding hackathon", role: "Research, personas and competitors", time: "June 2026 · team project", status: "🏆 1st place" },
+      problem: { t: "Many people skip healthcare out of fear.", p: "LGBTQIAPN+ people often avoid care because of discrimination, unprepared professionals or exposure of sensitive data. The problem isn't a lack of services, it's a lack of trust." },
+      solution: { t: "Finding who welcomes you, safely.", p: "A clickable prototype connecting patients to professionals and services ready to care for the community.", items: ["Professional search with inclusive-care filters", "Profiles with pronouns, reviews and inclusion tags", "Step-by-step simulated booking", "Services map and health library (PrEP, hormone therapy, mental health and rights)"] },
+      mine: { t: "My part: understanding the pain before the screens.", items: ["The day before, I researched the community's pain points in health, work and safety with the team, before we even knew the theme", "Built the personas and the competitor analysis", "Organized all research in a shared Notion that guided the team's decisions", "Helped stress-test whether the theme would hold up to the judges' questions"] },
+      results: { t: "First hackathon, first place.", p: "The judges received the pitch very well. One of them, a trans woman, shared her own experience of prejudice in healthcare and encouraged the team to take the idea further.", stats: [["1st", "place at Vibe Hack Queer"], ["1st", "hackathon I joined"]] },
+      gallery: "The team and the trophy"
+    },
+    shots: [
+      ["img/projetos/gags-1.jpg", "Equipe com o troféu", "Team with the trophy"],
+      ["img/projetos/gags-2.jpg", "Eu e o troféu de 1º lugar", "Me and the 1st place trophy"]
+    ]
+  },
+
+  "geolead": {
+    file: "geolead-ai.cls", cover: "img/projetos/geolead-1.jpg", repo: "https://github.com/vdornelass/geolead-ai", light: true,
+    stack: ["Salesforce", "Apex", "LWC", "Flows", "ViaCEP API", "Jira"],
+    pt: {
+      tag: "Residência Porto Digital & Capgemini · 2026.2",
+      title: "GeoLead AI: cada lead na praça certa.",
+      tagline: "Plataforma dentro do Salesforce pra vendas regionais: controla a verba das campanhas, valida o CEP do lead, roteia pra região certa, dá uma nota explicável e cobra atendimento em até 30 minutos.",
+      meta: { ctx: "Desafio da Residência em Software & IA · Tema 7", role: "Squad de Dados & Métricas", time: "2026.2 · 4 squads", status: "Concluído" },
+      problem: { t: "Vender em muitas cidades gera muito desperdício.", p: "Empresas com vendas em várias capitais e cidades do interior sofrem com verba aprovada de forma informal, endereços errados, leads esperando mais de 30 minutos na fila, vendedor atendendo no feeling e diretoria sem enxergar o retorno real de cada canal." },
+      solution: { t: "Cinco módulos, do orçamento ao ROI.", p: "O GeoLead organiza todo o funil regional dentro do Salesforce:", items: ["Governança de campanha, com travas de orçamento e aprovação em 2 níveis", "Captura com ViaCEP, que preenche o endereço e trata cidades de CEP único", "Roteamento territorial e lead score explicável por regras, sem caixa-preta", "Cockpit do vendedor com SLA de 30 minutos", "Conversão e ROI por campanha e por região"] },
+      mine: { t: "Minha parte: a base de dados e as métricas.", items: ["Fiz parte da squad de Dados & Métricas, que construiu a fundação do sistema", "Na squad, cuidamos da modelagem dos objetos personalizados, relacionamentos e record types", "Campos de fórmula e roll-ups que calculam custo, receita e ROI real de cada campanha", "Validation rules, como orçamento positivo e custo limitado a 110% do previsto"] },
+      results: { t: "Um produto de mercado, feito em squads.", p: "O time se dividiu em 4 squads com convenção de commits ligada ao Jira, pra cada mudança no código apontar pro card que a pediu.", stats: [["5", "módulos entregues"], ["4", "squads trabalhando em paralelo"], ["30 min", "de SLA pro primeiro contato"]] },
+      gallery: "Telas do produto"
+    },
+    en: {
+      tag: "Porto Digital & Capgemini residency · 2026.2",
+      title: "GeoLead AI: every lead in the right region.",
+      tagline: "Salesforce platform for regional sales: controls campaign budgets, validates the lead's postal code, routes it to the right region, gives an explainable score and enforces a 30-minute response.",
+      meta: { ctx: "Software & AI Residency challenge · Theme 7", role: "Data & Metrics squad", time: "2026.2 · 4 squads", status: "Completed" },
+      problem: { t: "Selling across many cities creates a lot of waste.", p: "Companies selling across state capitals and inland cities suffer from informally approved budgets, wrong addresses, leads waiting over 30 minutes, reps going by gut feeling and leadership unable to see the real return of each channel." },
+      solution: { t: "Five modules, from budget to ROI.", p: "GeoLead organizes the whole regional funnel inside Salesforce:", items: ["Campaign governance with budget locks and 2-level approval", "Capture with ViaCEP, autofilling addresses and handling single-code cities", "Territorial routing and a rule-based, explainable lead score", "Sales rep cockpit with a 30-minute SLA", "Conversion and ROI by campaign and region"] },
+      mine: { t: "My part: the data foundation and metrics.", items: ["I was part of the Data & Metrics squad, which built the system's foundation", "As a squad, we modeled custom objects, relationships and record types", "Formula fields and roll-ups computing each campaign's cost, revenue and real ROI", "Validation rules, such as positive budgets and cost capped at 110% of plan"] },
+      results: { t: "A market-ready product, built in squads.", p: "The team split into 4 squads with a commit convention linked to Jira, so every code change points to the card that asked for it.", stats: [["5", "modules delivered"], ["4", "squads working in parallel"], ["30 min", "first-contact SLA"]] },
+      gallery: "Product screens"
+    },
+    shots: [
+      ["img/projetos/geolead-1.jpg", "Painel executivo de ROI e metas", "Executive ROI and goals dashboard"],
+      ["img/projetos/geolead-2.jpg", "Página do lead com score e copiloto", "Lead page with score and copilot"],
+      ["img/projetos/geolead-3.jpg", "Captura guiada de lead em evento", "Guided lead capture at events"]
+    ]
+  },
+
+  "cade-o-dono": {
+    file: "cade-o-dono.html", cover: "img/projetos/cade-o-dono-1.jpg", repo: "https://github.com/Fililpe/cade-o-dono", site: "https://cade-o-dono.vercel.app",
+    stack: ["HTML", "CSS", "JavaScript", "Análise de dados", "Figma"],
+    pt: {
+      tag: "Residência Porto Digital · Prefeitura do Recife · 2026",
+      title: "Cadê o Dono? Imóvel abandonado é problema de saúde.",
+      tagline: "Plataforma pra mapear, vistoriar e agir sobre imóveis fechados e abandonados no Recife, unindo Saúde, Defesa Civil e Urbanismo.",
+      meta: { ctx: "Desafio real da Secretaria de Saúde do Recife", role: "Pesquisa, dados, documentação e pitch", time: "2026 · residência", status: "Concluído" },
+      problem: { t: "Portas fechadas que viram criadouros.", p: "Imóveis abandonados são inacessíveis pros agentes de vigilância e viram criadouros de Aedes aegypti, ratos e escorpiões, além de risco de desabamento. Cada secretaria via só um pedaço do problema." },
+      solution: { t: "Um fluxo único, três perfis.", p: "A plataforma junta denúncia, vistoria e gestão:", items: ["Cidadão denuncia o imóvel", "Agente de campo registra a vistoria", "Gestor acompanha tudo num dashboard georreferenciado", "Indicadores de sucesso: menos infestação, vistorias mais rápidas, menos desabamentos"] },
+      mine: { t: "Minha parte: o problema em dados e na apresentação.", items: ["Pesquisa e análise de dados sobre imóveis abandonados no Recife", "Documentação do problema, riscos e indicadores de sucesso", "Construção e apresentação do pitch"] },
+      results: { t: "Tecnologia a serviço da cidade.", p: "O projeto ligou o desafio da Prefeitura aos ODS 3 (saúde) e 11 (cidades sustentáveis), unindo três secretarias num só fluxo.", stats: [["3", "perfis de usuário"], ["3", "secretarias integradas"], ["ODS 3 e 11", "alinhados"]] },
+      gallery: "O time"
+    },
+    en: {
+      tag: "Porto Digital residency · Recife City Hall · 2026",
+      title: "Cadê o Dono? Abandoned buildings are a health problem.",
+      tagline: "Platform to map, inspect and act on closed and abandoned buildings in Recife, connecting Health, Civil Defense and Urban Planning.",
+      meta: { ctx: "Real challenge from Recife's Health Department", role: "Research, data, documentation and pitch", time: "2026 · residency", status: "Completed" },
+      problem: { t: "Closed doors that become breeding grounds.", p: "Abandoned buildings are out of reach for health agents and become breeding grounds for Aedes aegypti mosquitoes, rats and scorpions, besides collapse risks. Each department saw only part of the problem." },
+      solution: { t: "One flow, three profiles.", p: "The platform connects reports, inspections and management:", items: ["Citizens report a building", "Field agents log the inspection", "Managers follow everything on a geo-referenced dashboard", "Success metrics: less infestation, faster inspections, fewer collapses"] },
+      mine: { t: "My part: the problem in data and on stage.", items: ["Research and data analysis on abandoned buildings in Recife", "Documented the problem, risks and success metrics", "Built and presented the pitch"] },
+      results: { t: "Technology serving the city.", p: "The project linked the City Hall challenge to SDG 3 (health) and SDG 11 (sustainable cities).", stats: [["3", "user profiles"], ["3", "departments connected"], ["SDG 3 & 11", "aligned"]] },
+      gallery: "The team"
+    },
+    shots: [
+      ["img/projetos/cade-o-dono-1.jpg", "Equipe na CESAR School", "Team at CESAR School"],
+      ["img/projetos/cade-o-dono-2.jpg", "Equipe do Cadê o Dono", "The Cadê o Dono team"],
+      ["img/projetos/cade-o-dono-3.jpg", "Identidade visual", "Visual identity"]
+    ]
+  },
+
+  "azul-crm": {
+    file: "azul_crm.py", cover: "img/projetos/azul-crm-1.jpg", repo: "https://github.com/nathalialimaa/azul-crm", site: "https://azul-crm-intelligence.onrender.com", light: true,
+    stack: ["Python", "FastAPI", "Streamlit", "Gemini", "SQLite", "Dados ANAC"],
+    pt: {
+      tag: "Hackathon Avanade · 2026",
+      title: "Azul CRM: saber quem vai embora antes de ir.",
+      tagline: "Plataforma de inteligência de relacionamento que encontra clientes de alto valor, mostra sinais de evasão e sugere a próxima ação de retenção.",
+      meta: { ctx: "Hackathon Avanade, desafio de CRM pra aviação", role: "Desenvolvimento e análise de dados", time: "2026 · dupla com Nathalia Lima", status: "Concluído · online" },
+      problem: { t: "Clientes valiosos somem sem aviso.", p: "Companhias aéreas têm muitos dados de viagem, mas é difícil transformar isso em ação: quem vale mais, quem está pra sair e o que fazer agora." },
+      solution: { t: "Do dado público à próxima ação.", p: "Usamos dados públicos da ANAC com uma carteira de clientes sintéticos:", items: ["Segmentação e valor do cliente ao longo do tempo (CLV)", "Score de risco de evasão e fila de prioridades", "Assistente com IA (Gemini) que sugere ações de retenção", "Análise de sentimento e auditoria de viés", "Versão web responsiva e ambiente analítico em Streamlit"] },
+      mine: { t: "Minha parte: dados e código.", items: ["Trabalhei no pipeline de dados e nas análises de segmentação e risco", "Desenvolvi partes da aplicação junto com a Nathalia"] },
+      results: { t: "Um produto no ar, feito em dupla.", p: "A plataforma está publicada e tem testes de domínio, integração e segurança. O uso da IA tem limite diário e cache, pra não gastar à toa.", stats: [["8", "áreas na interface"], ["2", "pessoas no time"], ["100%", "dados de clientes sintéticos"]] },
+      gallery: "Telas"
+    },
+    en: {
+      tag: "Avanade Hackathon · 2026",
+      title: "Azul CRM: knowing who'll leave before they do.",
+      tagline: "Relationship intelligence platform that finds high-value customers, flags churn signals and suggests the next retention action.",
+      meta: { ctx: "Avanade Hackathon, CRM challenge for aviation", role: "Development and data analysis", time: "2026 · pair with Nathalia Lima", status: "Completed · live" },
+      problem: { t: "Valuable customers vanish without warning.", p: "Airlines have lots of travel data, but turning it into action is hard: who's most valuable, who's about to leave and what to do now." },
+      solution: { t: "From public data to the next action.", p: "We used public ANAC data with a synthetic customer base:", items: ["Segmentation and customer lifetime value (CLV)", "Churn risk score and priority queue", "AI assistant (Gemini) suggesting retention actions", "Sentiment analysis and bias audit", "Responsive web version plus a Streamlit analytics environment"] },
+      mine: { t: "My part: data and code.", items: ["Worked on the data pipeline and the segmentation and risk analyses", "Developed parts of the app together with Nathalia"] },
+      results: { t: "A live product, built by two people.", p: "The platform is published and has domain, integration and security tests. AI usage has a daily cap and cache, so nothing is wasted.", stats: [["8", "areas in the interface"], ["2", "people on the team"], ["100%", "synthetic customer data"]] },
+      gallery: "Screens"
+    },
+    shots: [
+      ["img/projetos/azul-crm-1.jpg", "Visão geral no desktop", "Desktop overview"],
+      ["img/casos/azul-tablet.jpg", "Versão tablet", "Tablet version"],
+      ["img/casos/azul-mobile.jpg", "Versão celular", "Phone version"]
+    ]
+  },
+
+  "dai": {
+    file: "dai-saude.fig", cover: "img/projetos/dai-1.jpg", repo: "https://github.com/wqiluc/Ideathon_Rfec_2026_2_MVP-DAI", site: "https://sniff-cherry-93985591.figma.site/", light: true,
+    stack: ["Figma", "WCAG 2.2", "IA", "QR Code", "B2G"],
+    pt: {
+      tag: "Ideathon RFEC 2026.2 · Acessibilidade · Recife",
+      title: "DAI: quando a pessoa não consegue explicar, a ficha explica.",
+      tagline: "Ficha médica figital (física + digital) num QR Code na carteirinha, pensada pra pessoas com deficiência visual em emergências.",
+      meta: { ctx: "Como a IA pode promover acessibilidade no mundo digital?", role: "Concorrentes e fluxo acessível", time: "Agosto de 2026 · equipe Titãs Tech", status: "Concluído" },
+      problem: { t: "Em emergência, quem não enxerga bem também tem dificuldade de se explicar.", p: "São 6,5 milhões de brasileiros com deficiência visual (IBGE) e o Recife é a 9ª capital com mais pessoas com deficiência: 182 mil. Na hora do socorro, falta informação rápida." },
+      solution: { t: "Uma ficha, três camadas de acesso.", p: "A pessoa preenche uma vez e a ficha vira um QR Code impresso no cartão que ela já carrega:", items: ["QR Code de emergência com a ficha básica, sem senha", "Acesso controlado: o profissional confirma o CPF pra ver dados sensíveis, com registro auditável", "IA que lê a ficha em voz alta, priorizando o mais importante", "Gratuito pra população, pago por prefeituras (B2G)"] },
+      mine: { t: "Minha parte: concorrentes e acessibilidade.", items: ["Análise de concorrentes: Be My Eyes, MedicAlert, Pulseiras SOS, MyID e DogTagClan", "Definição do fluxo de telas usando critérios da WCAG 2.2: contraste, tamanho de alvo, foco visível e leitor de tela", "Desenho das camadas de acesso (ficha básica, ficha completa e órgão público)"] },
+      results: { t: "Socorro mais rápido, menos erro.", p: "O protótipo navegável mostra do cadastro até o desbloqueio auditado do prontuário completo.", stats: [["182 mil", "pessoas com deficiência no Recife"], ["3", "camadas de acesso"], ["6", "telas no protótipo"]] },
+      gallery: "Fluxo de telas"
+    },
+    en: {
+      tag: "RFEC Ideathon 2026.2 · Accessibility · Recife",
+      title: "DAI: when someone can't explain, the record does.",
+      tagline: "A 'phygital' medical record in a QR Code on the card people already carry, designed for visually impaired people in emergencies.",
+      meta: { ctx: "How can AI promote accessibility in the digital world?", role: "Competitors and accessible flow", time: "August 2026 · team Titãs Tech", status: "Completed" },
+      problem: { t: "In an emergency, people who can't see well also struggle to explain themselves.", p: "6.5 million Brazilians have visual impairments (IBGE) and Recife is the 9th capital with the most people with disabilities: 182 thousand. When help arrives, quick information is missing." },
+      solution: { t: "One record, three access layers.", p: "People fill it in once and it becomes a QR Code printed on their card:", items: ["Emergency QR Code with the basic record, no password", "Controlled access: professionals confirm their ID to see sensitive data, with an audit log", "AI that reads the record aloud, prioritizing what matters", "Free for citizens, paid by city halls (B2G)"] },
+      mine: { t: "My part: competitors and accessibility.", items: ["Competitor analysis: Be My Eyes, MedicAlert, SOS bracelets, MyID and DogTagClan", "Defined the screen flow using WCAG 2.2 criteria: contrast, target size, visible focus and screen readers", "Designed the access layers (basic record, full record and public agencies)"] },
+      results: { t: "Faster help, fewer errors.", p: "The clickable prototype goes from sign-up to the audited unlock of the full medical record.", stats: [["182k", "people with disabilities in Recife"], ["3", "access layers"], ["6", "prototype screens"]] },
+      gallery: "Screen flow"
+    },
+    shots: [
+      ["img/projetos/dai-1.jpg", "Fluxo de cadastro", "Sign-up flow"],
+      ["img/projetos/dai-2.jpg", "Tela inicial", "Home screen"],
+      ["img/casos/dai-paciente.jpg", "O que o socorrista vê ao ler o QR", "What responders see after scanning"],
+      ["img/casos/dai-verificacao.jpg", "Verificação do profissional", "Professional verification"],
+      ["img/casos/dai-ficha-completa.jpg", "Ficha completa liberada", "Full record unlocked"],
+      ["img/eventos/ideathon-dai.jpg", "Equipe Titãs Tech", "Team Titãs Tech"]
+    ]
+  },
+
+  "localizacao": {
+    file: "localizacao.md", cover: "img/projetos/localizacao-1.jpg",
+    stack: ["Pesquisa de campo", "Dados abertos", "Dashboard", "SMS", "B2G"],
+    pt: {
+      tag: "Hackathon Recriando o Recife · 2026",
+      title: "LocalizAção: voltar pra casa sem medo.",
+      tagline: "Iniciativa que promove segurança e autonomia no deslocamento noturno de estudantes, com rotas iluminadas, alertas por SMS e dashboards pra gestão pública.",
+      meta: { ctx: "Desafios de segurança urbana da Prefeitura do Recife", role: "Pesquisa de campo, negócio e pitch", time: "2026 · em equipe", status: "Concluído" },
+      problem: { t: "A insegurança afasta estudantes da faculdade.", p: "Ouvimos quem vive essa realidade. Relatos de assaltos, assédio em ônibus lotados e gente mudando de rota pra se proteger mostraram que o problema afeta a permanência na universidade." },
+      solution: { t: "Rotas mais seguras e dados pra decidir.", p: "Como garantir segurança e autonomia no deslocamento noturno dos estudantes da Região Metropolitana do Recife?", items: ["Rotas iluminadas e tecnologia urbana nos trajetos", "Interface interativa e alertas por SMS, que funcionam sem internet", "Dashboard pra prefeitura acompanhar os pontos críticos", "Modelo B2G, com participação da população"] },
+      mine: { t: "Minha parte: ouvir, comparar e contar.", items: ["Pesquisa de campo com estudantes: o formulário que chegou a 83 respostas", "Análise de concorrentes e do modelo de negócio B2G", "Montagem dos slides e do pitch"] },
+      results: { t: "Os números que guiaram a solução.", p: "A pesquisa deu base pra cada decisão do projeto.", stats: [["83", "pessoas ouvidas"], ["81%", "não se sentem seguras no trajeto"], ["25%", "já foram assaltadas ou ameaçadas"]] },
+      gallery: "O time"
+    },
+    en: {
+      tag: "Recriando o Recife Hackathon · 2026",
+      title: "LocalizAção: getting home without fear.",
+      tagline: "Initiative for safe, autonomous night commutes for students, with lit routes, SMS alerts and dashboards for the city.",
+      meta: { ctx: "Urban safety challenges from Recife City Hall", role: "Field research, business and pitch", time: "2026 · team project", status: "Completed" },
+      problem: { t: "Insecurity keeps students away from college.", p: "We listened to people living this. Stories of robberies, harassment on crowded buses and students changing routes showed the problem affects whether they stay in college." },
+      solution: { t: "Safer routes and data to decide.", p: "How can we make students' night commutes in Greater Recife safe and autonomous?", items: ["Lit routes and urban technology along the way", "Interactive interface and SMS alerts that work offline", "Dashboard for the city to track critical spots", "B2G model with citizen participation"] },
+      mine: { t: "My part: listening, comparing and telling the story.", items: ["Field research with students: the survey reached 83 answers", "Competitor analysis and the B2G business model", "Built the slides and the pitch"] },
+      results: { t: "The numbers behind the solution.", p: "The survey grounded every decision in the project.", stats: [["83", "people surveyed"], ["81%", "don't feel safe on the way"], ["25%", "have been robbed or threatened"]] },
+      gallery: "The team"
+    },
+    shots: [
+      ["img/projetos/localizacao-1.jpg", "Equipe do LocalizAção", "The LocalizAção team"]
+    ]
+  }
+};
+window.CASOS_ORDEM = ["ai-safety", "gags", "geolead", "cade-o-dono", "azul-crm", "dai", "localizacao"];
