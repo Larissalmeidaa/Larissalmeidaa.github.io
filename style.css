@@ -330,8 +330,8 @@ h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.01em;
 .orbit-line.o1 { left: -30px; right: -30px; top: 26%; height: 24%; transform: rotate(-10deg); }
 .orbit-line.o2 { left: -50px; right: 10px; top: 50%; height: 30%; transform: rotate(12deg); }
 .chip-float { position: absolute; z-index: 3; font: 600 14px var(--sans); color: #fff; padding: 8px 16px; border-radius: 99px; box-shadow: 0 10px 24px -8px rgba(0,0,0,.6); }
-.chip-float.c1 { top: 18%; right: -18px; background: linear-gradient(90deg, #F472B6, #FB923C); }
-.chip-float.c2 { top: 44%; left: -14px; background: rgba(20,14,34,.9); border: 1px solid var(--line); }
+.chip-float.c1 { top: 18%; right: -18px; background: linear-gradient(90deg, #C084FC, #F472B6); }
+.chip-float.c2 { top: 44%; left: -14px; background: linear-gradient(90deg, #F04E23, #FF7A30); }
 .chip-float.c3 { bottom: 20%; right: -10px; background: linear-gradient(90deg, #0E7490, #0891B2); }
 .spark { position: absolute; left: 6px; top: 62%; width: 12px; height: 12px; border-radius: 50%; background: var(--pink); box-shadow: 0 0 14px var(--pink); z-index: 3; }
 .about-text p { font-size: 17.5px; font-weight: 300; color: #DDD6EC; margin-bottom: 16px; }
