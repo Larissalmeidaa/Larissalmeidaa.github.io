@@ -355,3 +355,15 @@ h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.01em;
   .lang-fixed { top: 14px; right: 14px; }
 }
 @media (max-width: 560px) { .skill-grid { grid-template-columns: 1fr; } .name-box { padding: 10px 16px 6px; } }
+
+/* ================= v10: interações ================= */
+.cursor-glow { position: fixed; left: 0; top: 0; width: 420px; height: 420px; margin: -210px 0 0 -210px; border-radius: 50%; pointer-events: none; z-index: -1;
+  background: radial-gradient(circle, rgba(240,171,252,.13) 0%, rgba(196,181,253,.06) 35%, transparent 70%); }
+.card, .skill-card, .side-nav { transition: transform .25s ease, border-color .25s, box-shadow .25s; transform-style: preserve-3d; position: relative; }
+.card::after, .skill-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 50%), rgba(240,171,252,.10), transparent 45%); }
+.card:hover::after, .skill-card:hover::after { opacity: 1; }
+.orb { transition: translate .1s linear; }
+.name { background-size: 200% 100%; animation: shine 8s ease-in-out infinite; }
+@keyframes shine { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@media (prefers-reduced-motion: reduce) { .name { animation: none; } }

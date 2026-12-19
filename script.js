@@ -1,35 +1,122 @@
 document.documentElement.classList.add("js");
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* ---------- Céu estrelado ---------- */
+/* ---------- Céu estrelado interativo ---------- */
 (() => {
   const c = document.getElementById("stars");
   const ctx = c.getContext("2d");
-  let stars = [], w, h, dpr;
+  const COLORS = ["#EDE6FF", "#F5D0FE", "#DDD6FE", "#FFE4C7"];
+  let stars = [], shooters = [], w, h, dpr;
+  let mx = 0, my = 0, tmx = 0, tmy = 0;          // mouse (suavizado)
+  let sy = scrollY, vScroll = 0, lastScroll = scrollY; // rolagem
   function size() {
     dpr = Math.min(window.devicePixelRatio || 1, 2);
     w = c.width = innerWidth * dpr; h = c.height = innerHeight * dpr;
-    const n = Math.round((innerWidth * innerHeight) / 4200);
-    stars = Array.from({ length: n }, () => ({
-      x: Math.random() * w, y: Math.random() * h,
-      r: (Math.random() * 1.1 + 0.25) * dpr,
-      a: Math.random(), s: Math.random() * 0.012 + 0.003,
-      v: (Math.random() * 0.06 + 0.01) * dpr
-    }));
+    const n = Math.round((innerWidth * innerHeight) / 2600);
+    stars = Array.from({ length: n }, () => {
+      const z = Math.random();                    // profundidade: 0 longe, 1 perto
+      return {
+        x: Math.random() * w, y: Math.random() * h, z,
+        r: (0.25 + z * 1.35) * dpr,
+        a: Math.random() * 6.28, s: 0.006 + Math.random() * 0.02,
+        fall: (0.04 + z * 0.22) * dpr,            // estrelas descendo devagar
+        col: COLORS[(Math.random() * COLORS.length) | 0]
+      };
+    });
   }
+  function shoot() {
+    if (reduce || document.hidden) return;
+    const fromLeft = Math.random() < 0.5;
+    shooters.push({
+      x: (fromLeft ? Math.random() * 0.5 : 0.5 + Math.random() * 0.5) * w,
+      y: Math.random() * h * 0.45,
+      vx: (fromLeft ? 1 : -1) * (7 + Math.random() * 5) * dpr,
+      vy: (3 + Math.random() * 2.5) * dpr,
+      life: 1
+    });
+  }
+  setInterval(() => { if (Math.random() < 0.7) shoot(); }, 2600);
+  addEventListener("mousemove", (e) => { tmx = (e.clientX / innerWidth - 0.5); tmy = (e.clientY / innerHeight - 0.5); }, { passive: true });
+  addEventListener("scroll", () => { const d = scrollY - lastScroll; lastScroll = scrollY; vScroll += d; }, { passive: true });
+
   function draw() {
     ctx.clearRect(0, 0, w, h);
+    mx += (tmx - mx) * 0.05; my += (tmy - my) * 0.05;
+    vScroll *= 0.88;                               // velocidade da rolagem vai amortecendo
     for (const s of stars) {
-      s.a += s.s; s.y -= s.v; if (s.y < 0) s.y = h;
-      ctx.globalAlpha = 0.35 + Math.abs(Math.sin(s.a)) * 0.65;
-      ctx.fillStyle = "#EDE6FF";
-      ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
+      s.a += s.s;
+      // cai devagar + passa junto com a rolagem (mais rápido as estrelas de perto)
+      s.y += s.fall - vScroll * (0.15 + s.z * 0.9) * dpr;
+      if (s.y > h + 4) { s.y = -4; s.x = Math.random() * w; }
+      if (s.y < -4) { s.y = h + 4; s.x = Math.random() * w; }
+      const px = s.x + mx * 40 * s.z * dpr, py = s.y + my * 30 * s.z * dpr; // parallax do mouse
+      const tw = 0.35 + Math.abs(Math.sin(s.a)) * 0.65;
+      ctx.globalAlpha = tw;
+      ctx.fillStyle = s.col;
+      // rastro quando a página rola rápido
+      const stretch = Math.min(Math.abs(vScroll) * (0.12 + s.z * 0.6) * dpr, 16 * dpr);
+      if (stretch > 1.5) {
+        ctx.fillRect(px - s.r * 0.5, py - (vScroll > 0 ? 0 : stretch), s.r, stretch);
+      } else {
+        ctx.beginPath(); ctx.arc(px, py, s.r, 0, Math.PI * 2); ctx.fill();
+      }
+      if (s.z > 0.85 && stretch <= 1.5) {                            // brilho nas estrelas mais próximas
+        ctx.globalAlpha = tw * 0.25;
+        ctx.beginPath(); ctx.arc(px, py, s.r * 3.2, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+    // estrelas cadentes
+    for (let k = shooters.length - 1; k >= 0; k--) {
+      const t = shooters[k];
+      t.x += t.vx; t.y += t.vy; t.life -= 0.012;
+      if (t.life <= 0 || t.x < -200 || t.x > w + 200 || t.y > h + 200) { shooters.splice(k, 1); continue; }
+      const len = 18;
+      const g = ctx.createLinearGradient(t.x, t.y, t.x - t.vx * len, t.y - t.vy * len);
+      g.addColorStop(0, "rgba(255,255,255," + t.life + ")");
+      g.addColorStop(0.3, "rgba(240,171,252," + t.life * 0.6 + ")");
+      g.addColorStop(1, "rgba(196,181,253,0)");
+      ctx.globalAlpha = 1; ctx.strokeStyle = g; ctx.lineWidth = 1.8 * dpr; ctx.lineCap = "round";
+      ctx.beginPath(); ctx.moveTo(t.x, t.y); ctx.lineTo(t.x - t.vx * len, t.y - t.vy * len); ctx.stroke();
+      ctx.fillStyle = "rgba(255,255,255," + t.life + ")";
+      ctx.beginPath(); ctx.arc(t.x, t.y, 1.6 * dpr, 0, Math.PI * 2); ctx.fill();
     }
     if (!reduce) requestAnimationFrame(draw);
   }
   size(); draw();
   addEventListener("resize", () => { size(); if (reduce) draw(); });
+
+  // planeta e brilhos acompanham o mouse de leve
+  const orb = document.querySelector(".orb");
+  const glows = document.querySelectorAll(".glow");
+  if (!reduce) (function follow() {
+    if (orb) orb.style.translate = `${mx * 26}px ${my * 20}px`;
+    glows.forEach((g, n) => g.style.translate = `${mx * (n ? -60 : 60)}px ${my * (n ? -40 : 40)}px`);
+    requestAnimationFrame(follow);
+  })();
 })();
+
+/* ---------- Brilho que segue o cursor ---------- */
+if (!reduce && matchMedia("(pointer: fine)").matches) {
+  const cg = document.createElement("div");
+  cg.className = "cursor-glow"; cg.setAttribute("aria-hidden", "true");
+  document.body.appendChild(cg);
+  let cx = innerWidth / 2, cy = innerHeight / 2, tx = cx, ty = cy;
+  addEventListener("mousemove", (e) => { tx = e.clientX; ty = e.clientY; }, { passive: true });
+  (function loop() { cx += (tx - cx) * 0.12; cy += (ty - cy) * 0.12; cg.style.transform = `translate(${cx}px, ${cy}px)`; requestAnimationFrame(loop); })();
+}
+
+/* ---------- Cards inclinam de leve com o mouse ---------- */
+if (!reduce && matchMedia("(pointer: fine)").matches) {
+  document.querySelectorAll(".card, .skill-card, .side-nav").forEach((el) => {
+    el.addEventListener("mousemove", (e) => {
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      el.style.transform = `perspective(900px) rotateX(${-y * 4}deg) rotateY(${x * 5}deg) translateY(-4px)`;
+      el.style.setProperty("--mx", (x + 0.5) * 100 + "%"); el.style.setProperty("--my", (y + 0.5) * 100 + "%");
+    });
+    el.addEventListener("mouseleave", () => { el.style.transform = ""; });
+  });
+}
 
 /* ---------- Carrossel de fotos ---------- */
 document.querySelectorAll(".carousel").forEach((box) => {
