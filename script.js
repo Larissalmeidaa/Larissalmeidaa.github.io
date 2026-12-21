@@ -37,7 +37,7 @@ const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   }
   setInterval(() => { if (Math.random() < 0.7) shoot(); }, 2600);
   addEventListener("mousemove", (e) => { tmx = (e.clientX / innerWidth - 0.5); tmy = (e.clientY / innerHeight - 0.5); }, { passive: true });
-  addEventListener("scroll", () => { const d = scrollY - lastScroll; lastScroll = scrollY; vScroll += d; }, { passive: true });
+  addEventListener("scroll", () => { const d = scrollY - lastScroll; lastScroll = scrollY; vScroll += d * 0.1; }, { passive: true });
 
   function draw() {
     ctx.clearRect(0, 0, w, h);
