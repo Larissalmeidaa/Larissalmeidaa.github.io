@@ -223,7 +223,7 @@ const EN = {
   "c8.ctx": "Academic project · CESAR School",
   "c8.desc": "Urban heat monitoring platform for Recife: maps heat islands neighborhood by neighborhood and tracks tree-planting interventions. As a team, we built the login and authentication module in Python, with MVC and file-based CRUD.",
   "c8.role": "<b>My part:</b> development and code documentation. My first bigger project, with branches and pull requests.",
-  "c10.ctx": "Group challenge · SEAL selection process (CESAR School)",
+  "c10.ctx": "Group challenge · SEAL selection process (UFPE)",
 "c10.desc": "System to help a logistics company move away from WhatsApp and spreadsheets: orders registered with all required data and delivery status visible to those who need it. We did requirements, architecture and prototype in four days.",
 "c10.role": "<b>My part:</b> customer (merchant) area screens in Figma with Figma Make, and presenting those screens and the software engineering techniques.",
 "c9.ctx": "Personal project",
