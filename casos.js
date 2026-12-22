@@ -155,22 +155,22 @@ window.CASOS = {
       tag: "Hackathon Avanade · 2026",
       title: "Azul CRM: saber quem vai embora antes de ir.",
       tagline: "Plataforma de inteligência de relacionamento que encontra clientes de alto valor, mostra sinais de evasão e sugere a próxima ação de retenção.",
-      meta: { ctx: "Hackathon Avanade, desafio de CRM pra aviação", role: "Desenvolvimento e análise de dados", time: "2026 · dupla com Nathalia Lima", status: "Concluído · online" },
+      meta: { ctx: "Hackathon Avanade, desafio de CRM pra aviação", role: "Dados, personas e auditoria de viés", time: "2026 · Time 55, com Nathalia Lima e Luan Ventura", status: "Concluído · online" },
       problem: { t: "Clientes valiosos somem sem aviso.", p: "Companhias aéreas têm muitos dados de viagem, mas é difícil transformar isso em ação: quem vale mais, quem está pra sair e o que fazer agora." },
       solution: { t: "Do dado público à próxima ação.", p: "Usamos dados públicos da ANAC com uma carteira de clientes sintéticos:", items: ["Segmentação e valor do cliente ao longo do tempo (CLV)", "Score de risco de evasão e fila de prioridades", "Assistente com IA (Gemini) que sugere ações de retenção", "Análise de sentimento e auditoria de viés", "Versão web responsiva e ambiente analítico em Streamlit"] },
-      mine: { t: "Minha parte: dados e código.", items: ["Trabalhei no pipeline de dados e nas análises de segmentação e risco", "Desenvolvi partes da aplicação junto com a Nathalia"] },
-      results: { t: "Um produto no ar, feito em dupla.", p: "A plataforma está publicada e tem testes de domínio, integração e segurança. O uso da IA tem limite diário e cache, pra não gastar à toa.", stats: [["8", "áreas na interface"], ["2", "pessoas no time"], ["100%", "dados de clientes sintéticos"]] },
+      mine: { t: "Minha parte: dos dados brutos à decisão.", items: ["Montei o pipeline com os dados públicos da ANAC, em camadas, e calibrei os clientes sintéticos com a demanda e os atrasos reais dos voos", "Calculei quanto cada cliente vale nos próximos 12 meses, pra priorizar quem mais importa manter", "Agrupei os clientes pelo comportamento, sem usar aeroporto, canal ou categoria de fidelidade", "Fiz a auditoria de viés e o checklist que exige consentimento antes de aprovar uma ação"] },
+      results: { t: "Um produto no ar, feito em equipe.", p: "A plataforma está publicada e tem testes de domínio, integração e segurança. O uso da IA tem limite diário e cache, pra não gastar à toa.", stats: [["8", "áreas na interface"], ["4", "personas de clientes"], ["100%", "dados de clientes sintéticos"]] },
       gallery: "Telas"
     },
     en: {
       tag: "Avanade Hackathon · 2026",
       title: "Azul CRM: knowing who'll leave before they do.",
       tagline: "Relationship intelligence platform that finds high-value customers, flags churn signals and suggests the next retention action.",
-      meta: { ctx: "Avanade Hackathon, CRM challenge for aviation", role: "Development and data analysis", time: "2026 · pair with Nathalia Lima", status: "Completed · live" },
+      meta: { ctx: "Avanade Hackathon, CRM challenge for aviation", role: "Data, personas and bias audit", time: "2026 · Team 55, with Nathalia Lima and Luan Ventura", status: "Completed · live" },
       problem: { t: "Valuable customers vanish without warning.", p: "Airlines have lots of travel data, but turning it into action is hard: who's most valuable, who's about to leave and what to do now." },
       solution: { t: "From public data to the next action.", p: "We used public ANAC data with a synthetic customer base:", items: ["Segmentation and customer lifetime value (CLV)", "Churn risk score and priority queue", "AI assistant (Gemini) suggesting retention actions", "Sentiment analysis and bias audit", "Responsive web version plus a Streamlit analytics environment"] },
-      mine: { t: "My part: data and code.", items: ["Worked on the data pipeline and the segmentation and risk analyses", "Developed parts of the app together with Nathalia"] },
-      results: { t: "A live product, built by two people.", p: "The platform is published and has domain, integration and security tests. AI usage has a daily cap and cache, so nothing is wasted.", stats: [["8", "areas in the interface"], ["2", "people on the team"], ["100%", "synthetic customer data"]] },
+      mine: { t: "My part: from raw data to decision.", items: ["Built the layered pipeline for ANAC public data and calibrated the synthetic customers with real flight demand and delays", "Estimated each customer's value over the next 12 months, to prioritise who matters most to keep", "Grouped customers by behaviour, without using airport, channel or loyalty tier", "Built the bias audit and the checklist that requires consent before an action is approved"] },
+      results: { t: "A live product, built as a team.", p: "The platform is published and has domain, integration and security tests. AI usage has a daily cap and cache, so nothing is wasted.", stats: [["8", "areas in the interface"], ["4", "customer personas"], ["100%", "synthetic customer data"]] },
       gallery: "Screens"
     },
     shots: [
